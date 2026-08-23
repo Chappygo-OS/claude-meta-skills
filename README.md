@@ -1,6 +1,6 @@
 # Claude Meta-Skills
 
-J'ai testé 47 skills Claude. 20 ont changé ma façon de travailler.
+J'ai testé 47 skills Claude. 24 ont changé ma façon de travailler.
 
 Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations de la façon dont Claude pense** — chaque conversation devient plus nette, plus rapide et plus utile. À installer une fois, à utiliser partout, sur n'importe quel sujet.
 
@@ -32,6 +32,10 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/facture-acompte` | `/facture-acompte [devis, %, événement déclencheur]` | Génère une facture d'acompte (.docx). |
 | `/facture-situation` | `/facture-situation [avancement, factures déjà émises]` | Génère une facture de situation avec traçabilité complète (.docx/.xlsx). |
 | `/facture-solde` | `/facture-solde [montant définitif, historique de facturation]` | Génère la facture de clôture de mission (.docx). |
+| `/contrat-moe` | `/contrat-moe [type de projet, mode d'honoraires]` | Génère un contrat de maîtrise d'œuvre complet (.docx). |
+| `/lettre-mission` | `/lettre-mission [mission courte, livrables]` | Génère une lettre de mission pour un engagement ponctuel (.docx). |
+| `/avenant-contrat` | `/avenant-contrat [référence contrat, modification]` | Génère un avenant modifiant un contrat existant (.docx). |
+| `/mise-en-demeure` | `/mise-en-demeure [facture, retard]` | Génère une relance graduée pour facture impayée (.docx). |
 
 ---
 
@@ -71,6 +75,10 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/facture-acompte` | [facture-acompte.zip](dist/facture-acompte.zip) |
 | `/facture-situation` | [facture-situation.zip](dist/facture-situation.zip) |
 | `/facture-solde` | [facture-solde.zip](dist/facture-solde.zip) |
+| `/contrat-moe` | [contrat-moe.zip](dist/contrat-moe.zip) |
+| `/lettre-mission` | [lettre-mission.zip](dist/lettre-mission.zip) |
+| `/avenant-contrat` | [avenant-contrat.zip](dist/avenant-contrat.zip) |
+| `/mise-en-demeure` | [mise-en-demeure.zip](dist/mise-en-demeure.zip) |
 
 **2. Importez la skill dans Claude.ai**
 
@@ -124,7 +132,7 @@ Relancez Claude Code puis utilisez `/skill-name` dans n'importe quelle conversat
 
 ---
 
-## Les 20 skills en détail
+## Les 24 skills en détail
 
 ### `/humanizer` — Supprime les tournures IA
 
@@ -284,6 +292,16 @@ Le cycle complet de facturation d'une mission de maîtrise d'œuvre en France : 
 
 ---
 
+### `/contrat-moe`, `/lettre-mission`, `/avenant-contrat`, `/mise-en-demeure` — Relations contractuelles d'architecte *(niche métier — architectes)*
+
+Le cycle contractuel complet d'un architecte en France : contrat de maîtrise d'œuvre complet (mode Ordre ou personnalisé), lettre de mission pour les engagements courts, avenant pour toute modification en cours de mission, et relance graduée en 3 niveaux pour les impayés (jusqu'à la mise en demeure LRAR). Clauses adaptées par type de projet (neuf, réhabilitation, extension, aménagement intérieur).
+
+> **À utiliser quand :** vous engagez, modifiez, ou devez faire respecter une mission d'architecte.
+
+<!-- screenshot : Le tableau comparatif des modifications d'un avenant (rédaction initiale vs. nouvelle), avec l'incidence financière en dessous. Fichier suggéré : docs/images/skill-avenant.png -->
+
+---
+
 ## Compatibilité
 
 | Skill | Claude.ai | Claude Code |
@@ -308,6 +326,10 @@ Le cycle complet de facturation d'une mission de maîtrise d'œuvre en France : 
 | `/facture-acompte` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
 | `/facture-situation` | ✅ Nécessite le skill `docx`/`xlsx` natif de Claude.ai | ✅ |
 | `/facture-solde` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
+| `/contrat-moe` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
+| `/lettre-mission` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
+| `/avenant-contrat` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
+| `/mise-en-demeure` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
 
 ---
 

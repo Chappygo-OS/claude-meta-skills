@@ -26,6 +26,10 @@ SKILLS = [
     "facture-acompte",
     "facture-situation",
     "facture-solde",
+    "contrat-moe",
+    "lettre-mission",
+    "avenant-contrat",
+    "mise-en-demeure",
     # Marketing Specialist pack (free tier only — premium skills are
     # distributed via educasium.com, not this public repo)
     "market-quick",

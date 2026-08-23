@@ -64,6 +64,10 @@ Reference files are named semantically (e.g. `frameworks.md`, `templates.md`, `p
 | `facture-acompte` | `/facture-acompte` | French architect deposit invoice (.docx) |
 | `facture-situation` | `/facture-situation` | French architect progress invoice (.docx/.xlsx) |
 | `facture-solde` | `/facture-solde` | French architect final/closing invoice (.docx) |
+| `contrat-moe` | `/contrat-moe` | French architect full mission contract (.docx) |
+| `lettre-mission` | `/lettre-mission` | French architect short-engagement letter (.docx) |
+| `avenant-contrat` | `/avenant-contrat` | French architect contract amendment (.docx) |
+| `mise-en-demeure` | `/mise-en-demeure` | French graduated unpaid-invoice follow-up (.docx) |
 
 ## Skill integration chains
 
@@ -77,6 +81,7 @@ Skills reference each other — common pipelines:
 - `/cr-chantier` / `/rapport-visite-chantier` → `/planning-chantier` (reported delays or progress trigger a cascade recalculation of the schedule)
 - `/metre-btp` → `/estimation-financiere-btp` (quantity takeoff from drawings, then priced)
 - `/devis-architecte` → `/facture-acompte` → `/facture-situation` (repeated) → `/facture-solde` (the full French architect billing lifecycle for one mission)
+- `/contrat-moe` / `/lettre-mission` → `/avenant-contrat` (scope/fee/deadline changes go through an amendment, never a rewrite) → `/mise-en-demeure` (if payment stops)
 
 ## Design note: one document type per skill
 
