@@ -1,6 +1,6 @@
 # Claude Meta-Skills
 
-J'ai testé 47 skills Claude. 14 ont changé ma façon de travailler.
+J'ai testé 47 skills Claude. 16 ont changé ma façon de travailler.
 
 Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations de la façon dont Claude pense** — chaque conversation devient plus nette, plus rapide et plus utile. À installer une fois, à utiliser partout, sur n'importe quel sujet.
 
@@ -26,6 +26,8 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/rapport-visite-chantier` | `/rapport-visite-chantier [ce que vous avez constaté]` | Génère un rapport de visite de chantier (.docx), plus léger qu'un CR. |
 | `/suivi-reserves` | `/suivi-reserves [liste ou mise à jour des réserves]` | Génère et met à jour un tableau de suivi des réserves (.xlsx) avec mise en forme conditionnelle. |
 | `/planning-chantier` | `/planning-chantier [CCTP, devis, ou description des lots]` | Génère un planning de chantier (Gantt .xlsx) conforme aux usages français. |
+| `/metre-btp` | `/metre-btp [plans en image ou PDF]` | Lit des plans et en extrait un métré structuré (.xlsx), prêt à chiffrer. |
+| `/estimation-financiere-btp` | `/estimation-financiere-btp [métré à valoriser]` | Chiffre un métré avec des prix unitaires marché France (.xlsx). |
 
 ---
 
@@ -59,6 +61,8 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/rapport-visite-chantier` | [rapport-visite-chantier.zip](dist/rapport-visite-chantier.zip) |
 | `/suivi-reserves` | [suivi-reserves.zip](dist/suivi-reserves.zip) |
 | `/planning-chantier` | [planning-chantier.zip](dist/planning-chantier.zip) |
+| `/metre-btp` | [metre-btp.zip](dist/metre-btp.zip) |
+| `/estimation-financiere-btp` | [estimation-financiere-btp.zip](dist/estimation-financiere-btp.zip) |
 
 **2. Importez la skill dans Claude.ai**
 
@@ -112,7 +116,7 @@ Relancez Claude Code puis utilisez `/skill-name` dans n'importe quelle conversat
 
 ---
 
-## Les 14 skills en détail
+## Les 16 skills en détail
 
 ### `/humanizer` — Supprime les tournures IA
 
@@ -246,6 +250,22 @@ Donnez un CCTP, un devis, un DPGF ou décrivez simplement les lots et contrainte
 
 ---
 
+### `/metre-btp` — Métré à partir de plans *(niche métier — architectes)*
+
+Donnez des plans en image ou PDF (aménagement, coupe, démolition, façade). Claude en extrait un métré complet et structuré par lot — surfaces, cloisons, portes, plafonds, sols, sanitaires — avec les valeurs non lisibles marquées "à confirmer sur site" plutôt qu'inventées.
+
+> **À utiliser quand :** vous avez des plans et devez en tirer un tableau de quantités chiffrables.
+
+---
+
+### `/estimation-financiere-btp` — Chiffrage BTP *(niche métier — architectes)*
+
+Prend un métré (le vôtre, ou celui produit par `/metre-btp`) et le valorise avec des prix unitaires marché France (fourchette min/moy/max, sourcés Batiprix), ajustés par région et par TVA applicable.
+
+> **À utiliser quand :** vous devez sortir une enveloppe budgétaire ou un chiffrage avant consultation d'entreprises.
+
+---
+
 ## Compatibilité
 
 | Skill | Claude.ai | Claude Code |
@@ -264,6 +284,8 @@ Donnez un CCTP, un devis, un DPGF ou décrivez simplement les lots et contrainte
 | `/rapport-visite-chantier` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
 | `/suivi-reserves` | ✅ Nécessite le skill `xlsx` natif de Claude.ai | ✅ |
 | `/planning-chantier` | ✅ Génération Python/openpyxl côté Claude.ai | ✅ |
+| `/metre-btp` | ✅ Lecture d'images native | ✅ |
+| `/estimation-financiere-btp` | ✅ | ✅ |
 
 ---
 

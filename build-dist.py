@@ -20,6 +20,8 @@ SKILLS = [
     "rapport-visite-chantier",
     "suivi-reserves",
     "planning-chantier",
+    "metre-btp",
+    "estimation-financiere-btp",
     # Marketing Specialist pack (free tier only — premium skills are
     # distributed via educasium.com, not this public repo)
     "market-quick",

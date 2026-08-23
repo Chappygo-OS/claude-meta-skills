@@ -58,6 +58,8 @@ Reference files are named semantically (e.g. `frameworks.md`, `templates.md`, `p
 | `rapport-visite-chantier` | `/rapport-visite-chantier` | French one-off site visit report, lighter than the CR (.docx) |
 | `suivi-reserves` | `/suivi-reserves` | French living defect/reserve tracker (.xlsx) |
 | `planning-chantier` | `/planning-chantier` | French construction-site execution Gantt (.xlsx, script-generated) |
+| `metre-btp` | `/metre-btp` | Extract a structured quantity takeoff (métré) from French construction drawings (.xlsx) |
+| `estimation-financiere-btp` | `/estimation-financiere-btp` | Price a métré against French market unit rates (.xlsx) |
 
 ## Skill integration chains
 
@@ -69,6 +71,7 @@ Skills reference each other — common pipelines:
 - `/cr-chantier` / `/rapport-visite-chantier` → `/suivi-reserves` (reserves noted during site follow-up feed the standing tracker)
 - `/pv-reception` → `/suivi-reserves` (reserves raised at reception seed the tracker)
 - `/cr-chantier` / `/rapport-visite-chantier` → `/planning-chantier` (reported delays or progress trigger a cascade recalculation of the schedule)
+- `/metre-btp` → `/estimation-financiere-btp` (quantity takeoff from drawings, then priced)
 
 ## Design note: one document type per skill
 
