@@ -52,6 +52,18 @@ Reference files are named semantically (e.g. `frameworks.md`, `templates.md`, `p
 | `frontend-slides` | `/frontend-slides` | Self-contained animated HTML presentation |
 | `decision-toolkit` | `/decision-toolkit` | 9-lens first-principles decision framework |
 | `mcp-builder` | `/mcp-builder` | Generate MCP server (TypeScript/Python) from API docs |
+| `design-critic` | `/design-critic` | Evidence-based architectural design critique across 6 axes |
+| `cr-chantier` | `/cr-chantier` | French weekly site-meeting minutes (.docx) |
+| `pv-reception` | `/pv-reception` | French formal work-reception record, triggers statutory warranties (.docx) |
+| `rapport-visite-chantier` | `/rapport-visite-chantier` | French one-off site visit report, lighter than the CR (.docx) |
+| `suivi-reserves` | `/suivi-reserves` | French living defect/reserve tracker (.xlsx) |
+| `planning-chantier` | `/planning-chantier` | French construction-site execution Gantt (.xlsx, script-generated) |
+| `metre-btp` | `/metre-btp` | Extract a structured quantity takeoff (métré) from French construction drawings (.xlsx) |
+| `estimation-financiere-btp` | `/estimation-financiere-btp` | Price a métré against French market unit rates (.xlsx) |
+| `devis-architecte` | `/devis-architecte` | French architect fee proposal (.docx) |
+| `facture-acompte` | `/facture-acompte` | French architect deposit invoice (.docx) |
+| `facture-situation` | `/facture-situation` | French architect progress invoice (.docx/.xlsx) |
+| `facture-solde` | `/facture-solde` | French architect final/closing invoice (.docx) |
 | `contrat-moe` | `/contrat-moe` | French architect full mission contract (.docx) |
 | `lettre-mission` | `/lettre-mission` | French architect short-engagement letter (.docx) |
 | `avenant-contrat` | `/avenant-contrat` | French architect contract amendment (.docx) |
@@ -64,4 +76,18 @@ Skills reference each other — common pipelines:
 - `/process-interviewer` → `/prompt-master` (spec a workflow, then clean up the resulting prompt)
 - `/find-skills` → `/process-interviewer` (no match found → interview to build a new one)
 - `/prompt-master` → any skill (pre-optimize complex input before passing to another skill)
+- `/cr-chantier` / `/rapport-visite-chantier` → `/suivi-reserves` (reserves noted during site follow-up feed the standing tracker)
+- `/pv-reception` → `/suivi-reserves` (reserves raised at reception seed the tracker)
+- `/cr-chantier` / `/rapport-visite-chantier` → `/planning-chantier` (reported delays or progress trigger a cascade recalculation of the schedule)
+- `/metre-btp` → `/estimation-financiere-btp` (quantity takeoff from drawings, then priced)
+- `/devis-architecte` → `/facture-acompte` → `/facture-situation` (repeated) → `/facture-solde` (the full French architect billing lifecycle for one mission)
 - `/contrat-moe` / `/lettre-mission` → `/avenant-contrat` (scope/fee/deadline changes go through an amendment, never a rewrite) → `/mise-en-demeure` (if payment stops)
+
+## Design note: one document type per skill
+
+Each French construction-admin skill (`cr-chantier`, `pv-reception`, `rapport-visite-chantier`,
+`suivi-reserves`, and any future ones covering contrats, devis/factures, urbanisme, etc.) covers
+exactly ONE document type. Do not bundle multiple document types into a single skill even when
+they share a domain (e.g. "chantier") — split by document, and cross-reference via "Skill
+integrations" in each SKILL.md instead. This keeps each skill's trigger conditions and output
+format unambiguous.

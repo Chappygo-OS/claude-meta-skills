@@ -1,6 +1,6 @@
 # Claude Meta-Skills
 
-J'ai testé 47 skills Claude. 12 ont changé ma façon de travailler.
+J'ai testé 47 skills Claude. 24 ont changé ma façon de travailler.
 
 Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations de la façon dont Claude pense** — chaque conversation devient plus nette, plus rapide et plus utile. À installer une fois, à utiliser partout, sur n'importe quel sujet.
 
@@ -20,6 +20,18 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/frontend-slides` | `/frontend-slides [votre sujet ou fichier]` | Crée une présentation animée dans votre navigateur. Un seul fichier, aucune installation. |
 | `/find-skills` | `/find-skills [ce que vous voulez faire]` | Cherche parmi 90 000+ skills communautaires avant de construire depuis zéro. |
 | `/mcp-builder` | `/mcp-builder [lien vers une doc API]` | Connecte Claude à n'importe quel logiciel qui a une API. Pour les profils plus techniques. |
+| `/design-critic` | `/design-critic [collez un plan, une coupe, un rendu...]` | Critique un projet d'architecture sur 2 à 4 points précis, ancrés dans ce qui est visible — jamais un avis générique. |
+| `/cr-chantier` | `/cr-chantier [notes de votre réunion de chantier]` | Génère un compte rendu de réunion de chantier (.docx) conforme aux usages français. |
+| `/pv-reception` | `/pv-reception [détails de la réception des travaux]` | Génère un PV de réception (.docx) avec ou sans réserves, déclenche les garanties légales. |
+| `/rapport-visite-chantier` | `/rapport-visite-chantier [ce que vous avez constaté]` | Génère un rapport de visite de chantier (.docx), plus léger qu'un CR. |
+| `/suivi-reserves` | `/suivi-reserves [liste ou mise à jour des réserves]` | Génère et met à jour un tableau de suivi des réserves (.xlsx) avec mise en forme conditionnelle. |
+| `/planning-chantier` | `/planning-chantier [CCTP, devis, ou description des lots]` | Génère un planning de chantier (Gantt .xlsx) conforme aux usages français. |
+| `/metre-btp` | `/metre-btp [plans en image ou PDF]` | Lit des plans et en extrait un métré structuré (.xlsx), prêt à chiffrer. |
+| `/estimation-financiere-btp` | `/estimation-financiere-btp [métré à valoriser]` | Chiffre un métré avec des prix unitaires marché France (.xlsx). |
+| `/devis-architecte` | `/devis-architecte [mission et mode de facturation]` | Génère un devis d'honoraires d'architecte (.docx), conforme aux mentions légales françaises. |
+| `/facture-acompte` | `/facture-acompte [devis, %, événement déclencheur]` | Génère une facture d'acompte (.docx). |
+| `/facture-situation` | `/facture-situation [avancement, factures déjà émises]` | Génère une facture de situation avec traçabilité complète (.docx/.xlsx). |
+| `/facture-solde` | `/facture-solde [montant définitif, historique de facturation]` | Génère la facture de clôture de mission (.docx). |
 | `/contrat-moe` | `/contrat-moe [type de projet, mode d'honoraires]` | Génère un contrat de maîtrise d'œuvre complet (.docx). |
 | `/lettre-mission` | `/lettre-mission [mission courte, livrables]` | Génère une lettre de mission pour un engagement ponctuel (.docx). |
 | `/avenant-contrat` | `/avenant-contrat [référence contrat, modification]` | Génère un avenant modifiant un contrat existant (.docx). |
@@ -51,6 +63,18 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/frontend-slides` | [frontend-slides.zip](dist/frontend-slides.zip) |
 | `/find-skills` | [find-skills.zip](dist/find-skills.zip) |
 | `/mcp-builder` | [mcp-builder.zip](dist/mcp-builder.zip) |
+| `/design-critic` | [design-critic.zip](dist/design-critic.zip) |
+| `/cr-chantier` | [cr-chantier.zip](dist/cr-chantier.zip) |
+| `/pv-reception` | [pv-reception.zip](dist/pv-reception.zip) |
+| `/rapport-visite-chantier` | [rapport-visite-chantier.zip](dist/rapport-visite-chantier.zip) |
+| `/suivi-reserves` | [suivi-reserves.zip](dist/suivi-reserves.zip) |
+| `/planning-chantier` | [planning-chantier.zip](dist/planning-chantier.zip) |
+| `/metre-btp` | [metre-btp.zip](dist/metre-btp.zip) |
+| `/estimation-financiere-btp` | [estimation-financiere-btp.zip](dist/estimation-financiere-btp.zip) |
+| `/devis-architecte` | [devis-architecte.zip](dist/devis-architecte.zip) |
+| `/facture-acompte` | [facture-acompte.zip](dist/facture-acompte.zip) |
+| `/facture-situation` | [facture-situation.zip](dist/facture-situation.zip) |
+| `/facture-solde` | [facture-solde.zip](dist/facture-solde.zip) |
 | `/contrat-moe` | [contrat-moe.zip](dist/contrat-moe.zip) |
 | `/lettre-mission` | [lettre-mission.zip](dist/lettre-mission.zip) |
 | `/avenant-contrat` | [avenant-contrat.zip](dist/avenant-contrat.zip) |
@@ -108,7 +132,7 @@ Relancez Claude Code puis utilisez `/skill-name` dans n'importe quelle conversat
 
 ---
 
-## Les 12 skills en détail
+## Les 24 skills en détail
 
 ### `/humanizer` — Supprime les tournures IA
 
@@ -190,6 +214,84 @@ Construit un serveur MCP fonctionnel à partir de la documentation d'une API. Ou
 
 ---
 
+### `/design-critic` — Critique de conception architecturale *(niche métier)*
+
+Donnez un plan, une coupe, une élévation ou un rendu. Claude identifie 2 à 4 problèmes précis, chacun rattaché à un axe de lecture (cohérence du concept, échelle et proportion, circulation, matérialité, contexte, ou faisabilité) et appuyé sur ce qui est visible dans le projet — jamais une critique générique. Trois tons disponibles : mentor (par défaut), harsh, ou encourageant.
+
+> **À utiliser quand :** vous préparez une revue de jury, un rendu client ou un dépôt de permis, et voulez un regard extérieur qui ne se contente pas de dire « intéressant ».
+
+<!-- screenshot : Un rapport Design Critic montrant 2-3 findings structurés (axe → constat → pourquoi ça compte → à tester), avec le plan ou le rendu annoté en référence. Fichier suggéré : docs/images/skill-design-critic.png -->
+
+---
+
+### `/cr-chantier` — Compte rendu de réunion de chantier *(niche métier — architectes)*
+
+Donnez vos notes de réunion de chantier, même brutes ou dictées à l'oral. Claude structure le compte rendu en 8 sections (présents/absents, avancement par lot, décisions, réserves, planning, diffusion) et génère un .docx conforme aux usages français. Fait foi en l'absence de contestation sous 8 jours.
+
+> **À utiliser quand :** vous sortez d'une réunion hebdomadaire de chantier et devez produire le CR.
+
+---
+
+### `/pv-reception` — PV de réception des travaux *(niche métier — architectes)*
+
+Génère le procès-verbal qui constate l'achèvement des travaux, avec ou sans réserves. Déclenche les garanties légales (parfait achèvement 1 an, biennale 2 ans, décennale 10 ans) — la formulation juridique est reproduite telle quelle, pas paraphrasée.
+
+> **À utiliser quand :** vous organisez la réception des travaux (OPR) et devez formaliser la décision et les réserves.
+
+---
+
+### `/rapport-visite-chantier` — Rapport de visite de chantier *(niche métier — architectes)*
+
+Version allégée du CR pour une visite ponctuelle hors réunion hebdomadaire : contrôle d'avancement, vérification d'une réserve, constat d'un problème spécifique.
+
+> **À utiliser quand :** vous passez sur le chantier en dehors du rythme des réunions et devez documenter ce que vous avez constaté.
+
+---
+
+### `/suivi-reserves` — Suivi des réserves / levée *(niche métier — architectes)*
+
+Génère et met à jour un tableau vivant (.xlsx) de toutes les réserves d'un chantier, avec mise en forme conditionnelle par statut, feuille de synthèse à formules, et répartition par lot. Éditez-le au fil de l'eau : "la réserve n°3 est levée" met à jour le fichier existant.
+
+> **À utiliser quand :** des réserves ont été émises (PV de réception ou CR) et doivent être suivies jusqu'à leur levée.
+
+---
+
+### `/planning-chantier` — Planning de chantier (Gantt) *(niche métier — architectes)*
+
+Donnez un CCTP, un devis, un DPGF ou décrivez simplement les lots et contraintes. Claude reconstitue l'enchaînement technique (gros œuvre → charpente → couverture → hors d'eau → hors d'air → second œuvre → réception) et génère un Gantt .xlsx à 3 onglets : planning coloré par lot, jalons, notice d'hypothèses. Un retard signalé recale tout le planning en cascade.
+
+> **À utiliser quand :** vous devez produire ou recaler un planning d'exécution de chantier.
+
+<!-- screenshot : Le Gantt planning-chantier ouvert dans un tableur, montrant les barres colorées par lot, les semaines de congés grisées, et la ligne de jalons. Fichier suggéré : docs/images/skill-planning-chantier.png -->
+
+---
+
+### `/metre-btp` — Métré à partir de plans *(niche métier — architectes)*
+
+Donnez des plans en image ou PDF (aménagement, coupe, démolition, façade). Claude en extrait un métré complet et structuré par lot — surfaces, cloisons, portes, plafonds, sols, sanitaires — avec les valeurs non lisibles marquées "à confirmer sur site" plutôt qu'inventées.
+
+> **À utiliser quand :** vous avez des plans et devez en tirer un tableau de quantités chiffrables.
+
+---
+
+### `/estimation-financiere-btp` — Chiffrage BTP *(niche métier — architectes)*
+
+Prend un métré (le vôtre, ou celui produit par `/metre-btp`) et le valorise avec des prix unitaires marché France (fourchette min/moy/max, sourcés Batiprix), ajustés par région et par TVA applicable.
+
+> **À utiliser quand :** vous devez sortir une enveloppe budgétaire ou un chiffrage avant consultation d'entreprises.
+
+---
+
+### `/devis-architecte`, `/facture-acompte`, `/facture-situation`, `/facture-solde` — Facturation d'architecte *(niche métier — architectes)*
+
+Le cycle complet de facturation d'une mission de maîtrise d'œuvre en France : devis (forfait, par phase ESQ→AOR, ou temps passé), facture d'acompte, factures de situation avec traçabilité complète de l'avancement, et facture de solde qui clôture la mission. Toutes les mentions légales obligatoires (Code de commerce, CGI) sont intégrées — numérotation continue, TVA, pénalités de retard, assurance décennale.
+
+> **À utiliser quand :** vous facturez une mission d'architecte, de la proposition initiale jusqu'à la clôture.
+
+<!-- screenshot : Une facture de situation montrant le tableau d'avancement par phase et le récapitulatif de facturation avec les déductions. Fichier suggéré : docs/images/skill-facture-situation.png -->
+
+---
+
 ### `/contrat-moe`, `/lettre-mission`, `/avenant-contrat`, `/mise-en-demeure` — Relations contractuelles d'architecte *(niche métier — architectes)*
 
 Le cycle contractuel complet d'un architecte en France : contrat de maîtrise d'œuvre complet (mode Ordre ou personnalisé), lettre de mission pour les engagements courts, avenant pour toute modification en cours de mission, et relance graduée en 3 niveaux pour les impayés (jusqu'à la mise en demeure LRAR). Clauses adaptées par type de projet (neuf, réhabilitation, extension, aménagement intérieur).
@@ -212,6 +314,18 @@ Le cycle contractuel complet d'un architecte en France : contrat de maîtrise d'
 | `/process-interviewer` | ✅ | ✅ |
 | `/find-skills` | ⚠️ Recherche web requise | ✅ |
 | `/mcp-builder` | ⚠️ Génération de code OK ; installation nécessite Claude Code | ✅ |
+| `/design-critic` | ✅ | ✅ |
+| `/cr-chantier` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
+| `/pv-reception` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
+| `/rapport-visite-chantier` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
+| `/suivi-reserves` | ✅ Nécessite le skill `xlsx` natif de Claude.ai | ✅ |
+| `/planning-chantier` | ✅ Génération Python/openpyxl côté Claude.ai | ✅ |
+| `/metre-btp` | ✅ Lecture d'images native | ✅ |
+| `/estimation-financiere-btp` | ✅ | ✅ |
+| `/devis-architecte` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
+| `/facture-acompte` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
+| `/facture-situation` | ✅ Nécessite le skill `docx`/`xlsx` natif de Claude.ai | ✅ |
+| `/facture-solde` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
 | `/contrat-moe` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
 | `/lettre-mission` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
 | `/avenant-contrat` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
