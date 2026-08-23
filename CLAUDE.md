@@ -60,6 +60,10 @@ Reference files are named semantically (e.g. `frameworks.md`, `templates.md`, `p
 | `planning-chantier` | `/planning-chantier` | French construction-site execution Gantt (.xlsx, script-generated) |
 | `metre-btp` | `/metre-btp` | Extract a structured quantity takeoff (métré) from French construction drawings (.xlsx) |
 | `estimation-financiere-btp` | `/estimation-financiere-btp` | Price a métré against French market unit rates (.xlsx) |
+| `devis-architecte` | `/devis-architecte` | French architect fee proposal (.docx) |
+| `facture-acompte` | `/facture-acompte` | French architect deposit invoice (.docx) |
+| `facture-situation` | `/facture-situation` | French architect progress invoice (.docx/.xlsx) |
+| `facture-solde` | `/facture-solde` | French architect final/closing invoice (.docx) |
 
 ## Skill integration chains
 
@@ -72,6 +76,7 @@ Skills reference each other — common pipelines:
 - `/pv-reception` → `/suivi-reserves` (reserves raised at reception seed the tracker)
 - `/cr-chantier` / `/rapport-visite-chantier` → `/planning-chantier` (reported delays or progress trigger a cascade recalculation of the schedule)
 - `/metre-btp` → `/estimation-financiere-btp` (quantity takeoff from drawings, then priced)
+- `/devis-architecte` → `/facture-acompte` → `/facture-situation` (repeated) → `/facture-solde` (the full French architect billing lifecycle for one mission)
 
 ## Design note: one document type per skill
 

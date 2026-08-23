@@ -22,6 +22,10 @@ SKILLS = [
     "planning-chantier",
     "metre-btp",
     "estimation-financiere-btp",
+    "devis-architecte",
+    "facture-acompte",
+    "facture-situation",
+    "facture-solde",
     # Marketing Specialist pack (free tier only — premium skills are
     # distributed via educasium.com, not this public repo)
     "market-quick",
