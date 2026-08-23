@@ -52,6 +52,7 @@ Reference files are named semantically (e.g. `frameworks.md`, `templates.md`, `p
 | `frontend-slides` | `/frontend-slides` | Self-contained animated HTML presentation |
 | `decision-toolkit` | `/decision-toolkit` | 9-lens first-principles decision framework |
 | `mcp-builder` | `/mcp-builder` | Generate MCP server (TypeScript/Python) from API docs |
+| `design-critic` | `/design-critic` | Evidence-based architectural design critique across 6 axes |
 | `cr-chantier` | `/cr-chantier` | French weekly site-meeting minutes (.docx) |
 | `pv-reception` | `/pv-reception` | French formal work-reception record, triggers statutory warranties (.docx) |
 | `rapport-visite-chantier` | `/rapport-visite-chantier` | French one-off site visit report, lighter than the CR (.docx) |

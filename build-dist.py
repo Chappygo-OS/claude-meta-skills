@@ -14,6 +14,7 @@ SKILLS = [
     "frontend-slides",
     "mcp-builder",
     "fact-checker",
+    "design-critic",
     "cr-chantier",
     "pv-reception",
     "rapport-visite-chantier",

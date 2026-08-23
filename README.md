@@ -1,6 +1,6 @@
 # Claude Meta-Skills
 
-J'ai testé 47 skills Claude. 12 ont changé ma façon de travailler.
+J'ai testé 47 skills Claude. 13 ont changé ma façon de travailler.
 
 Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations de la façon dont Claude pense** — chaque conversation devient plus nette, plus rapide et plus utile. À installer une fois, à utiliser partout, sur n'importe quel sujet.
 
@@ -20,6 +20,7 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/frontend-slides` | `/frontend-slides [votre sujet ou fichier]` | Crée une présentation animée dans votre navigateur. Un seul fichier, aucune installation. |
 | `/find-skills` | `/find-skills [ce que vous voulez faire]` | Cherche parmi 90 000+ skills communautaires avant de construire depuis zéro. |
 | `/mcp-builder` | `/mcp-builder [lien vers une doc API]` | Connecte Claude à n'importe quel logiciel qui a une API. Pour les profils plus techniques. |
+| `/design-critic` | `/design-critic [collez un plan, une coupe, un rendu...]` | Critique un projet d'architecture sur 2 à 4 points précis, ancrés dans ce qui est visible — jamais un avis générique. |
 | `/cr-chantier` | `/cr-chantier [notes de votre réunion de chantier]` | Génère un compte rendu de réunion de chantier (.docx) conforme aux usages français. |
 | `/pv-reception` | `/pv-reception [détails de la réception des travaux]` | Génère un PV de réception (.docx) avec ou sans réserves, déclenche les garanties légales. |
 | `/rapport-visite-chantier` | `/rapport-visite-chantier [ce que vous avez constaté]` | Génère un rapport de visite de chantier (.docx), plus léger qu'un CR. |
@@ -51,6 +52,7 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/frontend-slides` | [frontend-slides.zip](dist/frontend-slides.zip) |
 | `/find-skills` | [find-skills.zip](dist/find-skills.zip) |
 | `/mcp-builder` | [mcp-builder.zip](dist/mcp-builder.zip) |
+| `/design-critic` | [design-critic.zip](dist/design-critic.zip) |
 | `/cr-chantier` | [cr-chantier.zip](dist/cr-chantier.zip) |
 | `/pv-reception` | [pv-reception.zip](dist/pv-reception.zip) |
 | `/rapport-visite-chantier` | [rapport-visite-chantier.zip](dist/rapport-visite-chantier.zip) |
@@ -108,7 +110,7 @@ Relancez Claude Code puis utilisez `/skill-name` dans n'importe quelle conversat
 
 ---
 
-## Les 12 skills en détail
+## Les 13 skills en détail
 
 ### `/humanizer` — Supprime les tournures IA
 
@@ -190,6 +192,16 @@ Construit un serveur MCP fonctionnel à partir de la documentation d'une API. Ou
 
 ---
 
+### `/design-critic` — Critique de conception architecturale *(niche métier)*
+
+Donnez un plan, une coupe, une élévation ou un rendu. Claude identifie 2 à 4 problèmes précis, chacun rattaché à un axe de lecture (cohérence du concept, échelle et proportion, circulation, matérialité, contexte, ou faisabilité) et appuyé sur ce qui est visible dans le projet — jamais une critique générique. Trois tons disponibles : mentor (par défaut), harsh, ou encourageant.
+
+> **À utiliser quand :** vous préparez une revue de jury, un rendu client ou un dépôt de permis, et voulez un regard extérieur qui ne se contente pas de dire « intéressant ».
+
+<!-- screenshot : Un rapport Design Critic montrant 2-3 findings structurés (axe → constat → pourquoi ça compte → à tester), avec le plan ou le rendu annoté en référence. Fichier suggéré : docs/images/skill-design-critic.png -->
+
+---
+
 ### `/cr-chantier` — Compte rendu de réunion de chantier *(niche métier — architectes)*
 
 Donnez vos notes de réunion de chantier, même brutes ou dictées à l'oral. Claude structure le compte rendu en 8 sections (présents/absents, avancement par lot, décisions, réserves, planning, diffusion) et génère un .docx conforme aux usages français. Fait foi en l'absence de contestation sous 8 jours.
@@ -234,6 +246,7 @@ Génère et met à jour un tableau vivant (.xlsx) de toutes les réserves d'un c
 | `/process-interviewer` | ✅ | ✅ |
 | `/find-skills` | ⚠️ Recherche web requise | ✅ |
 | `/mcp-builder` | ⚠️ Génération de code OK ; installation nécessite Claude Code | ✅ |
+| `/design-critic` | ✅ | ✅ |
 | `/cr-chantier` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
 | `/pv-reception` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
 | `/rapport-visite-chantier` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
