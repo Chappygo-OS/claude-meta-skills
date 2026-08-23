@@ -14,6 +14,12 @@ SKILLS = [
     "frontend-slides",
     "mcp-builder",
     "fact-checker",
+    "design-critic",
+    "cr-chantier",
+    "pv-reception",
+    "rapport-visite-chantier",
+    "suivi-reserves",
+    "planning-chantier",
     "metre-btp",
     "estimation-financiere-btp",
     # Marketing Specialist pack (free tier only — premium skills are
