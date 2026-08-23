@@ -1,6 +1,6 @@
 # Claude Meta-Skills
 
-J'ai testé 47 skills Claude. 8 ont changé ma façon de travailler.
+J'ai testé 47 skills Claude. 9 ont changé ma façon de travailler.
 
 Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations de la façon dont Claude pense** — chaque conversation devient plus nette, plus rapide et plus utile. À installer une fois, à utiliser partout, sur n'importe quel sujet.
 
@@ -20,6 +20,7 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/frontend-slides` | `/frontend-slides [votre sujet ou fichier]` | Crée une présentation animée dans votre navigateur. Un seul fichier, aucune installation. |
 | `/find-skills` | `/find-skills [ce que vous voulez faire]` | Cherche parmi 90 000+ skills communautaires avant de construire depuis zéro. |
 | `/mcp-builder` | `/mcp-builder [lien vers une doc API]` | Connecte Claude à n'importe quel logiciel qui a une API. Pour les profils plus techniques. |
+| `/planning-chantier` | `/planning-chantier [CCTP, devis, ou description des lots]` | Génère un planning de chantier (Gantt .xlsx) conforme aux usages français. |
 
 ---
 
@@ -47,6 +48,7 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/frontend-slides` | [frontend-slides.zip](dist/frontend-slides.zip) |
 | `/find-skills` | [find-skills.zip](dist/find-skills.zip) |
 | `/mcp-builder` | [mcp-builder.zip](dist/mcp-builder.zip) |
+| `/planning-chantier` | [planning-chantier.zip](dist/planning-chantier.zip) |
 
 **2. Importez la skill dans Claude.ai**
 
@@ -100,7 +102,7 @@ Relancez Claude Code puis utilisez `/skill-name` dans n'importe quelle conversat
 
 ---
 
-## Les 8 skills en détail
+## Les 9 skills en détail
 
 ### `/humanizer` — Supprime les tournures IA
 
@@ -182,6 +184,16 @@ Construit un serveur MCP fonctionnel à partir de la documentation d'une API. Ou
 
 ---
 
+### `/planning-chantier` — Planning de chantier (Gantt) *(niche métier — architectes)*
+
+Donnez un CCTP, un devis, un DPGF ou décrivez simplement les lots et contraintes. Claude reconstitue l'enchaînement technique (gros œuvre → charpente → couverture → hors d'eau → hors d'air → second œuvre → réception) et génère un Gantt .xlsx à 3 onglets : planning coloré par lot, jalons, notice d'hypothèses. Un retard signalé recale tout le planning en cascade.
+
+> **À utiliser quand :** vous devez produire ou recaler un planning d'exécution de chantier.
+
+<!-- screenshot : Le Gantt planning-chantier ouvert dans un tableur, montrant les barres colorées par lot, les semaines de congés grisées, et la ligne de jalons. Fichier suggéré : docs/images/skill-planning-chantier.png -->
+
+---
+
 ## Compatibilité
 
 | Skill | Claude.ai | Claude Code |
@@ -194,6 +206,7 @@ Construit un serveur MCP fonctionnel à partir de la documentation d'une API. Ou
 | `/process-interviewer` | ✅ | ✅ |
 | `/find-skills` | ⚠️ Recherche web requise | ✅ |
 | `/mcp-builder` | ⚠️ Génération de code OK ; installation nécessite Claude Code | ✅ |
+| `/planning-chantier` | ✅ Génération Python/openpyxl côté Claude.ai | ✅ |
 
 ---
 

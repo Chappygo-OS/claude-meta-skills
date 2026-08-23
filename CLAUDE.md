@@ -52,6 +52,7 @@ Reference files are named semantically (e.g. `frameworks.md`, `templates.md`, `p
 | `frontend-slides` | `/frontend-slides` | Self-contained animated HTML presentation |
 | `decision-toolkit` | `/decision-toolkit` | 9-lens first-principles decision framework |
 | `mcp-builder` | `/mcp-builder` | Generate MCP server (TypeScript/Python) from API docs |
+| `planning-chantier` | `/planning-chantier` | French construction-site execution Gantt (.xlsx, script-generated) |
 
 ## Skill integration chains
 
@@ -60,3 +61,4 @@ Skills reference each other — common pipelines:
 - `/process-interviewer` → `/prompt-master` (spec a workflow, then clean up the resulting prompt)
 - `/find-skills` → `/process-interviewer` (no match found → interview to build a new one)
 - `/prompt-master` → any skill (pre-optimize complex input before passing to another skill)
+- `/cr-chantier` / `/rapport-visite-chantier` → `/planning-chantier` (reported delays or progress trigger a cascade recalculation of the schedule)
