@@ -52,6 +52,8 @@ Reference files are named semantically (e.g. `frameworks.md`, `templates.md`, `p
 | `frontend-slides` | `/frontend-slides` | Self-contained animated HTML presentation |
 | `decision-toolkit` | `/decision-toolkit` | 9-lens first-principles decision framework |
 | `mcp-builder` | `/mcp-builder` | Generate MCP server (TypeScript/Python) from API docs |
+| `metre-btp` | `/metre-btp` | Extract a structured quantity takeoff (métré) from French construction drawings (.xlsx) |
+| `estimation-financiere-btp` | `/estimation-financiere-btp` | Price a métré against French market unit rates (.xlsx) |
 
 ## Skill integration chains
 
@@ -60,3 +62,4 @@ Skills reference each other — common pipelines:
 - `/process-interviewer` → `/prompt-master` (spec a workflow, then clean up the resulting prompt)
 - `/find-skills` → `/process-interviewer` (no match found → interview to build a new one)
 - `/prompt-master` → any skill (pre-optimize complex input before passing to another skill)
+- `/metre-btp` → `/estimation-financiere-btp` (quantity takeoff from drawings, then priced)

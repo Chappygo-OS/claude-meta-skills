@@ -1,6 +1,6 @@
 # Claude Meta-Skills
 
-J'ai testé 47 skills Claude. 8 ont changé ma façon de travailler.
+J'ai testé 47 skills Claude. 10 ont changé ma façon de travailler.
 
 Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations de la façon dont Claude pense** — chaque conversation devient plus nette, plus rapide et plus utile. À installer une fois, à utiliser partout, sur n'importe quel sujet.
 
@@ -20,6 +20,8 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/frontend-slides` | `/frontend-slides [votre sujet ou fichier]` | Crée une présentation animée dans votre navigateur. Un seul fichier, aucune installation. |
 | `/find-skills` | `/find-skills [ce que vous voulez faire]` | Cherche parmi 90 000+ skills communautaires avant de construire depuis zéro. |
 | `/mcp-builder` | `/mcp-builder [lien vers une doc API]` | Connecte Claude à n'importe quel logiciel qui a une API. Pour les profils plus techniques. |
+| `/metre-btp` | `/metre-btp [plans en image ou PDF]` | Lit des plans et en extrait un métré structuré (.xlsx), prêt à chiffrer. |
+| `/estimation-financiere-btp` | `/estimation-financiere-btp [métré à valoriser]` | Chiffre un métré avec des prix unitaires marché France (.xlsx). |
 
 ---
 
@@ -47,6 +49,8 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/frontend-slides` | [frontend-slides.zip](dist/frontend-slides.zip) |
 | `/find-skills` | [find-skills.zip](dist/find-skills.zip) |
 | `/mcp-builder` | [mcp-builder.zip](dist/mcp-builder.zip) |
+| `/metre-btp` | [metre-btp.zip](dist/metre-btp.zip) |
+| `/estimation-financiere-btp` | [estimation-financiere-btp.zip](dist/estimation-financiere-btp.zip) |
 
 **2. Importez la skill dans Claude.ai**
 
@@ -100,7 +104,7 @@ Relancez Claude Code puis utilisez `/skill-name` dans n'importe quelle conversat
 
 ---
 
-## Les 8 skills en détail
+## Les 10 skills en détail
 
 ### `/humanizer` — Supprime les tournures IA
 
@@ -182,6 +186,22 @@ Construit un serveur MCP fonctionnel à partir de la documentation d'une API. Ou
 
 ---
 
+### `/metre-btp` — Métré à partir de plans *(niche métier — architectes)*
+
+Donnez des plans en image ou PDF (aménagement, coupe, démolition, façade). Claude en extrait un métré complet et structuré par lot — surfaces, cloisons, portes, plafonds, sols, sanitaires — avec les valeurs non lisibles marquées "à confirmer sur site" plutôt qu'inventées.
+
+> **À utiliser quand :** vous avez des plans et devez en tirer un tableau de quantités chiffrables.
+
+---
+
+### `/estimation-financiere-btp` — Chiffrage BTP *(niche métier — architectes)*
+
+Prend un métré (le vôtre, ou celui produit par `/metre-btp`) et le valorise avec des prix unitaires marché France (fourchette min/moy/max, sourcés Batiprix), ajustés par région et par TVA applicable.
+
+> **À utiliser quand :** vous devez sortir une enveloppe budgétaire ou un chiffrage avant consultation d'entreprises.
+
+---
+
 ## Compatibilité
 
 | Skill | Claude.ai | Claude Code |
@@ -194,6 +214,8 @@ Construit un serveur MCP fonctionnel à partir de la documentation d'une API. Ou
 | `/process-interviewer` | ✅ | ✅ |
 | `/find-skills` | ⚠️ Recherche web requise | ✅ |
 | `/mcp-builder` | ⚠️ Génération de code OK ; installation nécessite Claude Code | ✅ |
+| `/metre-btp` | ✅ Lecture d'images native | ✅ |
+| `/estimation-financiere-btp` | ✅ | ✅ |
 
 ---
 
