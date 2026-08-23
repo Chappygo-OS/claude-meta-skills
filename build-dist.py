@@ -15,6 +15,10 @@ SKILLS = [
     "mcp-builder",
     "fact-checker",
     "design-critic",
+    "cr-chantier",
+    "pv-reception",
+    "rapport-visite-chantier",
+    "suivi-reserves",
     # Marketing Specialist pack (free tier only — premium skills are
     # distributed via educasium.com, not this public repo)
     "market-quick",

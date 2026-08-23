@@ -53,6 +53,10 @@ Reference files are named semantically (e.g. `frameworks.md`, `templates.md`, `p
 | `decision-toolkit` | `/decision-toolkit` | 9-lens first-principles decision framework |
 | `mcp-builder` | `/mcp-builder` | Generate MCP server (TypeScript/Python) from API docs |
 | `design-critic` | `/design-critic` | Evidence-based architectural design critique across 6 axes |
+| `cr-chantier` | `/cr-chantier` | French weekly site-meeting minutes (.docx) |
+| `pv-reception` | `/pv-reception` | French formal work-reception record, triggers statutory warranties (.docx) |
+| `rapport-visite-chantier` | `/rapport-visite-chantier` | French one-off site visit report, lighter than the CR (.docx) |
+| `suivi-reserves` | `/suivi-reserves` | French living defect/reserve tracker (.xlsx) |
 
 ## Skill integration chains
 
@@ -61,3 +65,14 @@ Skills reference each other — common pipelines:
 - `/process-interviewer` → `/prompt-master` (spec a workflow, then clean up the resulting prompt)
 - `/find-skills` → `/process-interviewer` (no match found → interview to build a new one)
 - `/prompt-master` → any skill (pre-optimize complex input before passing to another skill)
+- `/cr-chantier` / `/rapport-visite-chantier` → `/suivi-reserves` (reserves noted during site follow-up feed the standing tracker)
+- `/pv-reception` → `/suivi-reserves` (reserves raised at reception seed the tracker)
+
+## Design note: one document type per skill
+
+Each French construction-admin skill (`cr-chantier`, `pv-reception`, `rapport-visite-chantier`,
+`suivi-reserves`, and any future ones covering contrats, devis/factures, urbanisme, etc.) covers
+exactly ONE document type. Do not bundle multiple document types into a single skill even when
+they share a domain (e.g. "chantier") — split by document, and cross-reference via "Skill
+integrations" in each SKILL.md instead. This keeps each skill's trigger conditions and output
+format unambiguous.
