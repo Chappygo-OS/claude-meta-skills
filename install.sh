@@ -27,6 +27,7 @@ skills=(
   "pv-reception"
   "rapport-visite-chantier"
   "suivi-reserves"
+  "planning-chantier"
 )
 
 echo "Installing Claude meta-skills to $TARGET_DIR"

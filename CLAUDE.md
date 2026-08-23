@@ -57,6 +57,7 @@ Reference files are named semantically (e.g. `frameworks.md`, `templates.md`, `p
 | `pv-reception` | `/pv-reception` | French formal work-reception record, triggers statutory warranties (.docx) |
 | `rapport-visite-chantier` | `/rapport-visite-chantier` | French one-off site visit report, lighter than the CR (.docx) |
 | `suivi-reserves` | `/suivi-reserves` | French living defect/reserve tracker (.xlsx) |
+| `planning-chantier` | `/planning-chantier` | French construction-site execution Gantt (.xlsx, script-generated) |
 
 ## Skill integration chains
 
@@ -67,6 +68,7 @@ Skills reference each other — common pipelines:
 - `/prompt-master` → any skill (pre-optimize complex input before passing to another skill)
 - `/cr-chantier` / `/rapport-visite-chantier` → `/suivi-reserves` (reserves noted during site follow-up feed the standing tracker)
 - `/pv-reception` → `/suivi-reserves` (reserves raised at reception seed the tracker)
+- `/cr-chantier` / `/rapport-visite-chantier` → `/planning-chantier` (reported delays or progress trigger a cascade recalculation of the schedule)
 
 ## Design note: one document type per skill
 

@@ -1,6 +1,6 @@
 # Claude Meta-Skills
 
-J'ai testé 47 skills Claude. 13 ont changé ma façon de travailler.
+J'ai testé 47 skills Claude. 14 ont changé ma façon de travailler.
 
 Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations de la façon dont Claude pense** — chaque conversation devient plus nette, plus rapide et plus utile. À installer une fois, à utiliser partout, sur n'importe quel sujet.
 
@@ -25,6 +25,7 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/pv-reception` | `/pv-reception [détails de la réception des travaux]` | Génère un PV de réception (.docx) avec ou sans réserves, déclenche les garanties légales. |
 | `/rapport-visite-chantier` | `/rapport-visite-chantier [ce que vous avez constaté]` | Génère un rapport de visite de chantier (.docx), plus léger qu'un CR. |
 | `/suivi-reserves` | `/suivi-reserves [liste ou mise à jour des réserves]` | Génère et met à jour un tableau de suivi des réserves (.xlsx) avec mise en forme conditionnelle. |
+| `/planning-chantier` | `/planning-chantier [CCTP, devis, ou description des lots]` | Génère un planning de chantier (Gantt .xlsx) conforme aux usages français. |
 
 ---
 
@@ -57,6 +58,7 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/pv-reception` | [pv-reception.zip](dist/pv-reception.zip) |
 | `/rapport-visite-chantier` | [rapport-visite-chantier.zip](dist/rapport-visite-chantier.zip) |
 | `/suivi-reserves` | [suivi-reserves.zip](dist/suivi-reserves.zip) |
+| `/planning-chantier` | [planning-chantier.zip](dist/planning-chantier.zip) |
 
 **2. Importez la skill dans Claude.ai**
 
@@ -110,7 +112,7 @@ Relancez Claude Code puis utilisez `/skill-name` dans n'importe quelle conversat
 
 ---
 
-## Les 13 skills en détail
+## Les 14 skills en détail
 
 ### `/humanizer` — Supprime les tournures IA
 
@@ -234,6 +236,16 @@ Génère et met à jour un tableau vivant (.xlsx) de toutes les réserves d'un c
 
 ---
 
+### `/planning-chantier` — Planning de chantier (Gantt) *(niche métier — architectes)*
+
+Donnez un CCTP, un devis, un DPGF ou décrivez simplement les lots et contraintes. Claude reconstitue l'enchaînement technique (gros œuvre → charpente → couverture → hors d'eau → hors d'air → second œuvre → réception) et génère un Gantt .xlsx à 3 onglets : planning coloré par lot, jalons, notice d'hypothèses. Un retard signalé recale tout le planning en cascade.
+
+> **À utiliser quand :** vous devez produire ou recaler un planning d'exécution de chantier.
+
+<!-- screenshot : Le Gantt planning-chantier ouvert dans un tableur, montrant les barres colorées par lot, les semaines de congés grisées, et la ligne de jalons. Fichier suggéré : docs/images/skill-planning-chantier.png -->
+
+---
+
 ## Compatibilité
 
 | Skill | Claude.ai | Claude Code |
@@ -251,6 +263,7 @@ Génère et met à jour un tableau vivant (.xlsx) de toutes les réserves d'un c
 | `/pv-reception` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
 | `/rapport-visite-chantier` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
 | `/suivi-reserves` | ✅ Nécessite le skill `xlsx` natif de Claude.ai | ✅ |
+| `/planning-chantier` | ✅ Génération Python/openpyxl côté Claude.ai | ✅ |
 
 ---
 

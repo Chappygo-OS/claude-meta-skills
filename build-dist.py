@@ -19,6 +19,7 @@ SKILLS = [
     "pv-reception",
     "rapport-visite-chantier",
     "suivi-reserves",
+    "planning-chantier",
     # Marketing Specialist pack (free tier only — premium skills are
     # distributed via educasium.com, not this public repo)
     "market-quick",
