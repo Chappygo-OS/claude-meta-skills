@@ -52,6 +52,10 @@ Reference files are named semantically (e.g. `frameworks.md`, `templates.md`, `p
 | `frontend-slides` | `/frontend-slides` | Self-contained animated HTML presentation |
 | `decision-toolkit` | `/decision-toolkit` | 9-lens first-principles decision framework |
 | `mcp-builder` | `/mcp-builder` | Generate MCP server (TypeScript/Python) from API docs |
+| `contrat-moe` | `/contrat-moe` | French architect full mission contract (.docx) |
+| `lettre-mission` | `/lettre-mission` | French architect short-engagement letter (.docx) |
+| `avenant-contrat` | `/avenant-contrat` | French architect contract amendment (.docx) |
+| `mise-en-demeure` | `/mise-en-demeure` | French graduated unpaid-invoice follow-up (.docx) |
 
 ## Skill integration chains
 
@@ -60,3 +64,4 @@ Skills reference each other — common pipelines:
 - `/process-interviewer` → `/prompt-master` (spec a workflow, then clean up the resulting prompt)
 - `/find-skills` → `/process-interviewer` (no match found → interview to build a new one)
 - `/prompt-master` → any skill (pre-optimize complex input before passing to another skill)
+- `/contrat-moe` / `/lettre-mission` → `/avenant-contrat` (scope/fee/deadline changes go through an amendment, never a rewrite) → `/mise-en-demeure` (if payment stops)

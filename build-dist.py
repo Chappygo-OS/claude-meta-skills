@@ -14,6 +14,10 @@ SKILLS = [
     "frontend-slides",
     "mcp-builder",
     "fact-checker",
+    "contrat-moe",
+    "lettre-mission",
+    "avenant-contrat",
+    "mise-en-demeure",
     # Marketing Specialist pack (free tier only — premium skills are
     # distributed via educasium.com, not this public repo)
     "market-quick",

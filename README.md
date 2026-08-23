@@ -1,6 +1,6 @@
 # Claude Meta-Skills
 
-J'ai testé 47 skills Claude. 8 ont changé ma façon de travailler.
+J'ai testé 47 skills Claude. 12 ont changé ma façon de travailler.
 
 Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations de la façon dont Claude pense** — chaque conversation devient plus nette, plus rapide et plus utile. À installer une fois, à utiliser partout, sur n'importe quel sujet.
 
@@ -20,6 +20,10 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/frontend-slides` | `/frontend-slides [votre sujet ou fichier]` | Crée une présentation animée dans votre navigateur. Un seul fichier, aucune installation. |
 | `/find-skills` | `/find-skills [ce que vous voulez faire]` | Cherche parmi 90 000+ skills communautaires avant de construire depuis zéro. |
 | `/mcp-builder` | `/mcp-builder [lien vers une doc API]` | Connecte Claude à n'importe quel logiciel qui a une API. Pour les profils plus techniques. |
+| `/contrat-moe` | `/contrat-moe [type de projet, mode d'honoraires]` | Génère un contrat de maîtrise d'œuvre complet (.docx). |
+| `/lettre-mission` | `/lettre-mission [mission courte, livrables]` | Génère une lettre de mission pour un engagement ponctuel (.docx). |
+| `/avenant-contrat` | `/avenant-contrat [référence contrat, modification]` | Génère un avenant modifiant un contrat existant (.docx). |
+| `/mise-en-demeure` | `/mise-en-demeure [facture, retard]` | Génère une relance graduée pour facture impayée (.docx). |
 
 ---
 
@@ -47,6 +51,10 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/frontend-slides` | [frontend-slides.zip](dist/frontend-slides.zip) |
 | `/find-skills` | [find-skills.zip](dist/find-skills.zip) |
 | `/mcp-builder` | [mcp-builder.zip](dist/mcp-builder.zip) |
+| `/contrat-moe` | [contrat-moe.zip](dist/contrat-moe.zip) |
+| `/lettre-mission` | [lettre-mission.zip](dist/lettre-mission.zip) |
+| `/avenant-contrat` | [avenant-contrat.zip](dist/avenant-contrat.zip) |
+| `/mise-en-demeure` | [mise-en-demeure.zip](dist/mise-en-demeure.zip) |
 
 **2. Importez la skill dans Claude.ai**
 
@@ -100,7 +108,7 @@ Relancez Claude Code puis utilisez `/skill-name` dans n'importe quelle conversat
 
 ---
 
-## Les 8 skills en détail
+## Les 12 skills en détail
 
 ### `/humanizer` — Supprime les tournures IA
 
@@ -182,6 +190,16 @@ Construit un serveur MCP fonctionnel à partir de la documentation d'une API. Ou
 
 ---
 
+### `/contrat-moe`, `/lettre-mission`, `/avenant-contrat`, `/mise-en-demeure` — Relations contractuelles d'architecte *(niche métier — architectes)*
+
+Le cycle contractuel complet d'un architecte en France : contrat de maîtrise d'œuvre complet (mode Ordre ou personnalisé), lettre de mission pour les engagements courts, avenant pour toute modification en cours de mission, et relance graduée en 3 niveaux pour les impayés (jusqu'à la mise en demeure LRAR). Clauses adaptées par type de projet (neuf, réhabilitation, extension, aménagement intérieur).
+
+> **À utiliser quand :** vous engagez, modifiez, ou devez faire respecter une mission d'architecte.
+
+<!-- screenshot : Le tableau comparatif des modifications d'un avenant (rédaction initiale vs. nouvelle), avec l'incidence financière en dessous. Fichier suggéré : docs/images/skill-avenant.png -->
+
+---
+
 ## Compatibilité
 
 | Skill | Claude.ai | Claude Code |
@@ -194,6 +212,10 @@ Construit un serveur MCP fonctionnel à partir de la documentation d'une API. Ou
 | `/process-interviewer` | ✅ | ✅ |
 | `/find-skills` | ⚠️ Recherche web requise | ✅ |
 | `/mcp-builder` | ⚠️ Génération de code OK ; installation nécessite Claude Code | ✅ |
+| `/contrat-moe` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
+| `/lettre-mission` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
+| `/avenant-contrat` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
+| `/mise-en-demeure` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
 
 ---
 
