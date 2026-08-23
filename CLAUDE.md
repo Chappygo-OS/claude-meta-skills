@@ -52,6 +52,10 @@ Reference files are named semantically (e.g. `frameworks.md`, `templates.md`, `p
 | `frontend-slides` | `/frontend-slides` | Self-contained animated HTML presentation |
 | `decision-toolkit` | `/decision-toolkit` | 9-lens first-principles decision framework |
 | `mcp-builder` | `/mcp-builder` | Generate MCP server (TypeScript/Python) from API docs |
+| `devis-architecte` | `/devis-architecte` | French architect fee proposal (.docx) |
+| `facture-acompte` | `/facture-acompte` | French architect deposit invoice (.docx) |
+| `facture-situation` | `/facture-situation` | French architect progress invoice (.docx/.xlsx) |
+| `facture-solde` | `/facture-solde` | French architect final/closing invoice (.docx) |
 
 ## Skill integration chains
 
@@ -60,3 +64,4 @@ Skills reference each other — common pipelines:
 - `/process-interviewer` → `/prompt-master` (spec a workflow, then clean up the resulting prompt)
 - `/find-skills` → `/process-interviewer` (no match found → interview to build a new one)
 - `/prompt-master` → any skill (pre-optimize complex input before passing to another skill)
+- `/devis-architecte` → `/facture-acompte` → `/facture-situation` (repeated) → `/facture-solde` (the full French architect billing lifecycle for one mission)

@@ -1,6 +1,6 @@
 # Claude Meta-Skills
 
-J'ai testé 47 skills Claude. 8 ont changé ma façon de travailler.
+J'ai testé 47 skills Claude. 12 ont changé ma façon de travailler.
 
 Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations de la façon dont Claude pense** — chaque conversation devient plus nette, plus rapide et plus utile. À installer une fois, à utiliser partout, sur n'importe quel sujet.
 
@@ -20,6 +20,10 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/frontend-slides` | `/frontend-slides [votre sujet ou fichier]` | Crée une présentation animée dans votre navigateur. Un seul fichier, aucune installation. |
 | `/find-skills` | `/find-skills [ce que vous voulez faire]` | Cherche parmi 90 000+ skills communautaires avant de construire depuis zéro. |
 | `/mcp-builder` | `/mcp-builder [lien vers une doc API]` | Connecte Claude à n'importe quel logiciel qui a une API. Pour les profils plus techniques. |
+| `/devis-architecte` | `/devis-architecte [mission et mode de facturation]` | Génère un devis d'honoraires d'architecte (.docx), conforme aux mentions légales françaises. |
+| `/facture-acompte` | `/facture-acompte [devis, %, événement déclencheur]` | Génère une facture d'acompte (.docx). |
+| `/facture-situation` | `/facture-situation [avancement, factures déjà émises]` | Génère une facture de situation avec traçabilité complète (.docx/.xlsx). |
+| `/facture-solde` | `/facture-solde [montant définitif, historique de facturation]` | Génère la facture de clôture de mission (.docx). |
 
 ---
 
@@ -47,6 +51,10 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/frontend-slides` | [frontend-slides.zip](dist/frontend-slides.zip) |
 | `/find-skills` | [find-skills.zip](dist/find-skills.zip) |
 | `/mcp-builder` | [mcp-builder.zip](dist/mcp-builder.zip) |
+| `/devis-architecte` | [devis-architecte.zip](dist/devis-architecte.zip) |
+| `/facture-acompte` | [facture-acompte.zip](dist/facture-acompte.zip) |
+| `/facture-situation` | [facture-situation.zip](dist/facture-situation.zip) |
+| `/facture-solde` | [facture-solde.zip](dist/facture-solde.zip) |
 
 **2. Importez la skill dans Claude.ai**
 
@@ -100,7 +108,7 @@ Relancez Claude Code puis utilisez `/skill-name` dans n'importe quelle conversat
 
 ---
 
-## Les 8 skills en détail
+## Les 12 skills en détail
 
 ### `/humanizer` — Supprime les tournures IA
 
@@ -182,6 +190,16 @@ Construit un serveur MCP fonctionnel à partir de la documentation d'une API. Ou
 
 ---
 
+### `/devis-architecte`, `/facture-acompte`, `/facture-situation`, `/facture-solde` — Facturation d'architecte *(niche métier — architectes)*
+
+Le cycle complet de facturation d'une mission de maîtrise d'œuvre en France : devis (forfait, par phase ESQ→AOR, ou temps passé), facture d'acompte, factures de situation avec traçabilité complète de l'avancement, et facture de solde qui clôture la mission. Toutes les mentions légales obligatoires (Code de commerce, CGI) sont intégrées — numérotation continue, TVA, pénalités de retard, assurance décennale.
+
+> **À utiliser quand :** vous facturez une mission d'architecte, de la proposition initiale jusqu'à la clôture.
+
+<!-- screenshot : Une facture de situation montrant le tableau d'avancement par phase et le récapitulatif de facturation avec les déductions. Fichier suggéré : docs/images/skill-facture-situation.png -->
+
+---
+
 ## Compatibilité
 
 | Skill | Claude.ai | Claude Code |
@@ -194,6 +212,10 @@ Construit un serveur MCP fonctionnel à partir de la documentation d'une API. Ou
 | `/process-interviewer` | ✅ | ✅ |
 | `/find-skills` | ⚠️ Recherche web requise | ✅ |
 | `/mcp-builder` | ⚠️ Génération de code OK ; installation nécessite Claude Code | ✅ |
+| `/devis-architecte` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
+| `/facture-acompte` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
+| `/facture-situation` | ✅ Nécessite le skill `docx`/`xlsx` natif de Claude.ai | ✅ |
+| `/facture-solde` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
 
 ---
 

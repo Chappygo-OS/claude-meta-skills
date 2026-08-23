@@ -22,6 +22,10 @@ skills=(
   "frontend-slides"
   "decision-toolkit"
   "mcp-builder"
+  "devis-architecte"
+  "facture-acompte"
+  "facture-situation"
+  "facture-solde"
 )
 
 echo "Installing Claude meta-skills to $TARGET_DIR"
