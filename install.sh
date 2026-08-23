@@ -22,6 +22,11 @@ skills=(
   "frontend-slides"
   "decision-toolkit"
   "mcp-builder"
+  "design-critic"
+  "cr-chantier"
+  "pv-reception"
+  "rapport-visite-chantier"
+  "suivi-reserves"
   "planning-chantier"
 )
 
