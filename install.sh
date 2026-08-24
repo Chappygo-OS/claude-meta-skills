@@ -38,6 +38,10 @@ skills=(
   "lettre-mission"
   "avenant-contrat"
   "mise-en-demeure"
+  "permis-construire"
+  "declaration-prealable"
+  "permis-demolir"
+  "permis-amenager"
 )
 
 echo "Installing Claude meta-skills to $TARGET_DIR"

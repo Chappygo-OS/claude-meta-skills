@@ -68,6 +68,10 @@ Reference files are named semantically (e.g. `frameworks.md`, `templates.md`, `p
 | `lettre-mission` | `/lettre-mission` | French architect short-engagement letter (.docx) |
 | `avenant-contrat` | `/avenant-contrat` | French architect contract amendment (.docx) |
 | `mise-en-demeure` | `/mise-en-demeure` | French graduated unpaid-invoice follow-up (.docx) |
+| `permis-construire` | `/permis-construire` | French PC/PCMI support documents: checklist, notice, bordereau |
+| `declaration-prealable` | `/declaration-prealable` | French DP/DPMI support documents: checklist, notice |
+| `permis-demolir` | `/permis-demolir` | French demolition permit support documents: checklist, notice |
+| `permis-amenager` | `/permis-amenager` | French land-development permit support documents: checklist, notice |
 
 ## Skill integration chains
 
@@ -82,6 +86,7 @@ Skills reference each other — common pipelines:
 - `/metre-btp` → `/estimation-financiere-btp` (quantity takeoff from drawings, then priced)
 - `/devis-architecte` → `/facture-acompte` → `/facture-situation` (repeated) → `/facture-solde` (the full French architect billing lifecycle for one mission)
 - `/contrat-moe` / `/lettre-mission` → `/avenant-contrat` (scope/fee/deadline changes go through an amendment, never a rewrite) → `/mise-en-demeure` (if payment stops)
+- `/permis-demolir` → `/permis-construire` (demolition followed by reconstruction on the same site)
 
 ## Design note: one document type per skill
 
@@ -91,3 +96,12 @@ exactly ONE document type. Do not bundle multiple document types into a single s
 they share a domain (e.g. "chantier") — split by document, and cross-reference via "Skill
 integrations" in each SKILL.md instead. This keeps each skill's trigger conditions and output
 format unambiguous.
+
+## Design note: one dossier type per urbanisme skill
+
+`permis-construire`, `declaration-prealable`, `permis-demolir`, and `permis-amenager` split by
+**dossier type** (which CERFA procedure applies), not by document type — each skill's checklist
++ notice descriptive + bordereau (where applicable) are always requested together for that one
+procedure, matching how architects actually ask for them. This is a deliberate variant of the
+"one document type per skill" rule above: the natural atomic unit here is the dossier, not the
+individual piece.
