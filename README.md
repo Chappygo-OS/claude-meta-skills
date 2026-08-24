@@ -1,6 +1,6 @@
 # Claude Meta-Skills
 
-J'ai testé 47 skills Claude. 24 ont changé ma façon de travailler.
+J'ai testé 47 skills Claude. 28 ont changé ma façon de travailler.
 
 Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations de la façon dont Claude pense** — chaque conversation devient plus nette, plus rapide et plus utile. À installer une fois, à utiliser partout, sur n'importe quel sujet.
 
@@ -36,6 +36,10 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/lettre-mission` | `/lettre-mission [mission courte, livrables]` | Génère une lettre de mission pour un engagement ponctuel (.docx). |
 | `/avenant-contrat` | `/avenant-contrat [référence contrat, modification]` | Génère un avenant modifiant un contrat existant (.docx). |
 | `/mise-en-demeure` | `/mise-en-demeure [facture, retard]` | Génère une relance graduée pour facture impayée (.docx). |
+| `/permis-construire` | `/permis-construire [projet, zone ABF ?]` | Génère les documents d'appui pour un PC/PCMI : checklist, notice, bordereau. |
+| `/declaration-prealable` | `/declaration-prealable [nature des travaux]` | Génère les documents d'appui pour une DP/DPMI : checklist, notice. |
+| `/permis-demolir` | `/permis-demolir [bâtiment à démolir, motifs]` | Génère les documents d'appui pour un PD : checklist, notice de démolition. |
+| `/permis-amenager` | `/permis-amenager [lotissement, lots]` | Génère les documents d'appui pour un PA : checklist, notice de présentation. |
 
 ---
 
@@ -79,6 +83,10 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/lettre-mission` | [lettre-mission.zip](dist/lettre-mission.zip) |
 | `/avenant-contrat` | [avenant-contrat.zip](dist/avenant-contrat.zip) |
 | `/mise-en-demeure` | [mise-en-demeure.zip](dist/mise-en-demeure.zip) |
+| `/permis-construire` | [permis-construire.zip](dist/permis-construire.zip) |
+| `/declaration-prealable` | [declaration-prealable.zip](dist/declaration-prealable.zip) |
+| `/permis-demolir` | [permis-demolir.zip](dist/permis-demolir.zip) |
+| `/permis-amenager` | [permis-amenager.zip](dist/permis-amenager.zip) |
 
 **2. Importez la skill dans Claude.ai**
 
@@ -132,7 +140,7 @@ Relancez Claude Code puis utilisez `/skill-name` dans n'importe quelle conversat
 
 ---
 
-## Les 24 skills en détail
+## Les 28 skills en détail
 
 ### `/humanizer` — Supprime les tournures IA
 
@@ -302,6 +310,16 @@ Le cycle contractuel complet d'un architecte en France : contrat de maîtrise d'
 
 ---
 
+### `/permis-construire`, `/declaration-prealable`, `/permis-demolir`, `/permis-amenager` — Dossiers d'urbanisme *(niche métier — architectes)*
+
+Les documents d'appui pour monter un dossier d'urbanisme en France — checklist des pièces personnalisée et notice descriptive pour chaque type de procédure (PC/PCMI, DP/DPMI, permis de démolir, permis d'aménager). Ne remplit pas les formulaires CERFA et ne produit pas les plans — seulement les documents de support (notice, checklist, bordereau). Prend en compte les spécificités zone ABF.
+
+> **À utiliser quand :** vous montez un dossier de permis ou de déclaration et devez produire la checklist et la notice qui l'accompagnent.
+
+<!-- screenshot : Une checklist de pièces à fournir en xlsx, avec les lignes ABF mises en évidence, à côté de la notice descriptive correspondante. Fichier suggéré : docs/images/skill-permis-construire.png -->
+
+---
+
 ## Compatibilité
 
 | Skill | Claude.ai | Claude Code |
@@ -330,6 +348,10 @@ Le cycle contractuel complet d'un architecte en France : contrat de maîtrise d'
 | `/lettre-mission` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
 | `/avenant-contrat` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
 | `/mise-en-demeure` | ✅ Nécessite le skill `docx` natif de Claude.ai | ✅ |
+| `/permis-construire` | ✅ Nécessite les skills `docx`/`xlsx` natifs de Claude.ai | ✅ |
+| `/declaration-prealable` | ✅ Nécessite les skills `docx`/`xlsx` natifs de Claude.ai | ✅ |
+| `/permis-demolir` | ✅ Nécessite les skills `docx`/`xlsx` natifs de Claude.ai | ✅ |
+| `/permis-amenager` | ✅ Nécessite les skills `docx`/`xlsx` natifs de Claude.ai | ✅ |
 
 ---
 

@@ -30,6 +30,10 @@ SKILLS = [
     "lettre-mission",
     "avenant-contrat",
     "mise-en-demeure",
+    "permis-construire",
+    "declaration-prealable",
+    "permis-demolir",
+    "permis-amenager",
     # Marketing Specialist pack (free tier only — premium skills are
     # distributed via educasium.com, not this public repo)
     "market-quick",
