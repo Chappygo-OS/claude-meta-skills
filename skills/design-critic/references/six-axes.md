@@ -40,7 +40,9 @@ Each axis below has a one-line definition, what "good" looks like, and example c
 
 **Good looks like:** a stranger could tell which street this building is on from the building alone.
 
-**Example finding:** "The south facade is nearly blank glazing in a site with no adjacent shade — without a stated brise-soleil or overhang strategy, this reads as an energy problem deferred to the MEP consultant rather than resolved in the envelope."
+**Example finding:** "The south facade is nearly blank glazing on a site with no adjacent shade, and the brief asks for comfortable living rooms in summer — without a visible brise-soleil, overhang, or shutter strategy, summer comfort reads as a problem deferred to the engineers rather than resolved in the envelope."
+
+**Limits of this axis:** it reads how the design answers its site and the intent of the local rules; it never concludes that a project complies or not with the PLU, RE2020, accessibility or fire regulations. Only cite a regulation that applies to the project type (RE2020, for instance, concerns new construction and certain extensions, not the renovation of existing buildings), and phrase any doubt as a point to verify.
 
 ## 6. Innovation vs. feasibility
 

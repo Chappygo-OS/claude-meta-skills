@@ -1,95 +1,105 @@
-# Prix unitaires de référence — marché France
+# Ordres de grandeur de prix unitaires — France métropolitaine
 
-Fourchettes min/moy/max par poste, avec source. Snapshot indicatif — à réactualiser périodiquement, pas une source de vérité en temps réel.
+**Version de la table : novembre 2026.**
 
-## Lots Gros Œuvre / Démolition
+## À lire avant usage
 
-| Poste | U | Min | Moy | Max | Source |
+- Ces valeurs sont des **ordres de grandeur génériques**, compilés pour ce skill. Elles ne proviennent pas d'une base de prix nommée et ne sont **pas sourcées ligne par ligne** : ne jamais les présenter comme des prix Batiprix, d'une fédération ou d'un organisme.
+- Elles ne servent **qu'à défaut** de prix fournis par l'utilisateur (bordereau d'agence, retours d'appels d'offres, base de prix à laquelle il est abonné, devis).
+- Prix **HT, fourniture et pose**, pour un ouvrage courant, chantier accessible, quantités moyennes, hors installations de chantier. Les petites quantités, les accès difficiles, les sites occupés, les exigences particulières (acoustique, feu, hygiène) et la gamme des produits font sortir des fourchettes.
+- Valeur « province hors grandes métropoles ». Appliquer le coefficient régional retenu avec l'utilisateur ; aucun coefficient n'est fixé d'office.
+- Les prix du BTP évoluent : au-delà de quelques mois, actualiser (ex. index BT01 de l'INSEE) ou remplacer par des prix récents.
+- Les lots suivent la numérotation de `/metre-btp`.
+
+## LOT 01 — Démolition / Dépose
+
+| Poste | U | Min | Moy | Max | Contenu supposé |
 |---|---|---|---|---|---|
-| Dépose cloison placo | m² | 15 | 22 | 30 | Batiprix dépose |
-| Démolition maçonnerie | m² | 25 | 40 | 60 | Batiprix démolition |
-| Dépose carrelage | m² | 12 | 18 | 25 | Marché |
+| Dépose cloison légère (plaques de plâtre sur ossature) | m² | 15 | 22 | 30 | Dépose, tri, évacuation |
+| Démolition cloison maçonnée non porteuse | m² | 25 | 40 | 60 | Démolition, évacuation ; hors reprise structure |
+| Dépose carrelage de sol | m² | 12 | 18 | 25 | Dépose, évacuation ; hors ragréage |
+| Démolition d'élément porteur | — | — | — | — | À chiffrer sur devis après étude structure |
 
-## Lot Cloisons / Plâtrerie
+## LOT 02 — Cloisons / Doublages / Plâtrerie / Faux-plafonds
 
-| Poste | U | Min | Moy | Max | Source |
+| Poste | U | Min | Moy | Max | Contenu supposé |
 |---|---|---|---|---|---|
-| Cloison placo BA13 standard | m² | 34 | 50 | 67 | Batiprix cloison |
-| Cloison placo phonique (bureau) | m² | 45 | 60 | 80 | Batiprix phonique |
-| Doublage ITI laine minérale + placo | m² | 40 | 55 | 70 | Batiprix doublage |
-| Faux-plafond placo BA13 suspendu | m² | 30 | 45 | 70 | Batiprix plafond |
-| Faux-plafond dalles minérales 60×60 | m² | 32 | 45 | 81 | Batiprix dalles |
+| Cloison plaques de plâtre sur ossature, standard | m² | 35 | 50 | 70 | Une face mesurée, parements deux faces, isolant si prévu, bandes |
+| Cloison plaques de plâtre à performance acoustique renforcée | m² | 45 | 65 | 90 | Selon performance exigée |
+| Doublage isolant (isolation thermique par l'intérieur) | m² | 40 | 55 | 80 | Isolant + parement ; varie fortement avec l'épaisseur d'isolant |
+| Faux-plafond plaques de plâtre sur ossature | m² | 30 | 45 | 70 | Hors isolant, hors trappes |
+| Faux-plafond en dalles sur ossature apparente | m² | 30 | 45 | 80 | Dalles courantes ; dalles acoustiques ou hygiène en haut de fourchette |
 
-## Lot Menuiseries Intérieures
+## LOT 03 — Menuiseries intérieures
 
-| Poste | U | Min | Moy | Max | Source |
+| Poste | U | Min | Moy | Max | Contenu supposé |
 |---|---|---|---|---|---|
-| Bloc-porte 73cm fourni posé | u | 300 | 450 | 650 | Marché |
-| Bloc-porte 83cm fourni posé | u | 350 | 500 | 700 | Marché |
-| Bloc-porte 93cm fourni posé | u | 350 | 500 | 700 | Marché |
-| Porte double vantaux | u | 600 | 900 | 1400 | Marché |
+| Bloc-porte battant simple, âme alvéolaire, largeur courante | u | 300 | 450 | 700 | Huisserie, quincaillerie standard, finition à peindre ou prépeinte |
+| Bloc-porte à âme pleine ou acoustique | u | 450 | 700 | 1 100 | Selon performance |
+| Bloc-porte coupe-feu | u | — | — | — | À chiffrer sur devis (degré, PV, ferme-porte) |
+| Porte à deux vantaux | u | 600 | 900 | 1 400 | Standard |
 
-## Lot Revêtements de Sol
+## LOT 04 — Menuiseries extérieures
 
-| Poste | U | Min | Moy | Max | Source |
+Trop dépendant du matériau, des dimensions, des performances et de la pose (neuf, rénovation, dépose totale) pour un ordre de grandeur générique utile : **à chiffrer sur devis ou avec les prix de l'utilisateur.**
+
+## LOT 05 — Revêtements de sol
+
+| Poste | U | Min | Moy | Max | Contenu supposé |
 |---|---|---|---|---|---|
-| Sol LVT lames fourni posé (bureaux) | m² | 35 | 50 | 65 | Marché LVT |
-| Sol LVT zones humides | m² | 40 | 55 | 70 | Marché LVT |
-| Carrelage grès cérame fourni posé | m² | 45 | 70 | 120 | Batiprix carrelage |
-| Parquet stratifié fourni posé | m² | 30 | 50 | 80 | Marché parquet |
-| Moquette fournie posée | m² | 20 | 35 | 55 | Marché moquette |
-| Plinthe fournie posée | ml | 8 | 12 | 18 | Marché |
-| Ragréage sol | m² | 20 | 30 | 40 | Batiprix |
+| Sol souple en lames ou dalles (type LVT) | m² | 35 | 50 | 70 | Sur support préparé |
+| Sol souple en lés (PVC, linoléum) | m² | 30 | 45 | 65 | Sur support préparé, soudure des joints |
+| Carrelage grès cérame | m² | 45 | 70 | 120 | Collé, format courant ; grands formats en haut de fourchette |
+| Parquet stratifié | m² | 30 | 45 | 70 | Flottant, sous-couche |
+| Parquet contrecollé | m² | 50 | 80 | 130 | Collé ou flottant |
+| Moquette | m² | 20 | 35 | 55 | Lés ou dalles |
+| Plinthe | ml | 8 | 12 | 20 | Selon matériau |
+| Ragréage de sol | m² | 12 | 20 | 35 | Selon épaisseur et état du support |
 
-## Lot Peintures
+## LOT 06 — Peintures
 
-| Poste | U | Min | Moy | Max | Source |
+| Poste | U | Min | Moy | Max | Contenu supposé |
 |---|---|---|---|---|---|
-| Peinture mur support neuf placo | m² | 18 | 28 | 35 | Travaux.com |
-| Peinture mur existant rénovation | m² | 20 | 28 | 40 | Travaux.com |
-| Peinture plafond (plus complexe) | m² | 25 | 32 | 40 | Travaux.com |
-| Peinture mur état dégradé | m² | 35 | 45 | 65 | Marché |
+| Peinture murs sur support neuf (plaques de plâtre) | m² | 15 | 25 | 35 | Impression + 2 couches |
+| Peinture murs sur support existant en bon état | m² | 18 | 28 | 40 | Préparation légère + 2 couches |
+| Peinture murs sur support dégradé | m² | 30 | 45 | 65 | Rebouchage, enduit, ponçage + 2 couches |
+| Peinture plafonds | m² | 20 | 30 | 40 | Impression + 2 couches |
 
-## Lot Revêtements Muraux
+## LOT 07 — Revêtements muraux
 
-| Poste | U | Min | Moy | Max | Source |
+| Poste | U | Min | Moy | Max | Contenu supposé |
 |---|---|---|---|---|---|
-| Faïence murale fournie posée | m² | 40 | 65 | 110 | Batiprix faïence |
-| Enduit résine mural | m² | 35 | 50 | 80 | Marché |
-| Lambris bois fourni posé | m² | 45 | 75 | 120 | Marché |
+| Faïence murale | m² | 40 | 65 | 110 | Collée, format courant |
+| Enduit décoratif ou résine murale | m² | 35 | 55 | 90 | Selon produit |
+| Lambris bois | m² | 45 | 75 | 120 | Sur tasseaux |
 
-## Lot Électricité
+## LOT 08 — Électricité
 
-| Poste | U | Min | Moy | Max | Source |
+| Poste | U | Min | Moy | Max | Contenu supposé |
 |---|---|---|---|---|---|
-| Prise double fournie posée | u | 80 | 120 | 180 | Batiprix élec |
-| Interrupteur fourni posé | u | 60 | 90 | 130 | Batiprix élec |
-| Spot LED encastré fourni posé | u | 80 | 130 | 200 | Marché |
-| Tableau divisionnaire + câblage | ff | 2000 | 3500 | 6000 | Marché |
-| Gaine technique électrique | ml | 15 | 25 | 40 | Marché |
+| Prise de courant (point complet) | u | 60 | 100 | 160 | Appareillage + alimentation depuis réseau existant à proximité |
+| Point de commande (interrupteur) | u | 50 | 85 | 130 | Idem |
+| Point lumineux encastré | u | 70 | 120 | 200 | Hors luminaire haut de gamme |
+| Tableau, distribution, mise en conformité | — | — | — | — | À chiffrer sur devis selon périmètre |
 
-## Lot Plomberie / Sanitaires
+## LOT 09 — Plomberie / Sanitaires
 
-| Poste | U | Min | Moy | Max | Source |
+| Poste | U | Min | Moy | Max | Contenu supposé |
 |---|---|---|---|---|---|
-| WC complet fourni posé | u | 400 | 600 | 900 | Batiprix sanitaires |
-| Lavabo + robinetterie fourni posé | u | 300 | 450 | 700 | Batiprix |
-| Douche + receveur fournie posée | u | 600 | 1000 | 1800 | Marché |
-| Raccordements réseau eau/évac | ff | 1500 | 2500 | 4000 | Marché |
+| WC posé au sol, gamme standard | u | 400 | 600 | 900 | Raccordement sur attentes existantes |
+| WC suspendu avec bâti-support | u | 700 | 1 000 | 1 600 | Idem |
+| Lavabo + robinetterie | u | 300 | 450 | 700 | Idem |
+| Douche (receveur, paroi, mitigeur) | u | 900 | 1 500 | 2 500 | Hors revêtements muraux |
+| Réseaux d'alimentation et d'évacuation | — | — | — | — | À chiffrer sur devis selon tracé |
 
-## Lot Climatisation / VMC
+## LOT 10 — Chauffage / Ventilation / Climatisation
 
-| Poste | U | Min | Moy | Max | Source |
+Prix très dépendants du dimensionnement (étude thermique), du nombre d'unités et des longueurs de réseaux : **à chiffrer sur devis ou avec les prix de l'utilisateur.** Ne pas valoriser un équipement CVC sans puissance et sans configuration connues.
+
+## LOT 11 — Mobilier / Agencement
+
+| Poste | U | Min | Moy | Max | Contenu supposé |
 |---|---|---|---|---|---|
-| Split mural 2.5kW fourni posé | u | 800 | 1200 | 1800 | Marché clim |
-| Groupe extérieur multi-split | u | 1500 | 2200 | 3500 | Marché clim |
-| Réseau frigorifique + gaines | ff | 2000 | 3000 | 5000 | Marché |
-| VMC double flux fournie posée | u | 1500 | 2500 | 4000 | Marché VMC |
-
-## Lot Mobilier / Agencement
-
-| Poste | U | Min | Moy | Max | Source |
-|---|---|---|---|---|---|
-| Plan de travail bureau fourni posé | ml | 300 | 500 | 800 | Marché |
-| Armoire/placard bureau fourni posé | u | 400 | 700 | 1200 | Marché |
-| Plan de travail cuisine + meuble bas | ml | 400 | 600 | 900 | Marché |
+| Plan de travail stratifié | ml | 150 | 300 | 500 | Hors meubles ; matériaux minéraux ou pierre au-delà |
+| Meubles bas + plan de travail (cuisine, kitchenette) | ml | 400 | 700 | 1 200 | Gamme courante, hors électroménager |
+| Placard / rangement intégré | ml | 300 | 600 | 1 100 | Façades + aménagement intérieur |

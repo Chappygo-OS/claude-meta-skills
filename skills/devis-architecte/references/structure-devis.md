@@ -1,32 +1,37 @@
 # Devis (proposition d'honoraires) — structure complète
 
-## Informations spécifiques à collecter
+> Tous les montants, taux, pourcentages et délais de ce fichier sont des **gabarits** (`X`, `[à préciser]`) ou des **exemples non normatifs**. Les honoraires d'architecte sont libres : ils sont fixés par l'architecte et acceptés par le client. Ne jamais appliquer un chiffre de ce fichier sans l'accord explicite de l'utilisateur.
 
-En plus des informations communes (émetteur, client, mission) :
-- **Objet du devis** (description de la mission proposée)
-- **Mode de facturation** (forfait / par phase / temps passé / combiné)
-- **Détail des prestations** avec prix unitaire
-- **Montant estimé des travaux** (si honoraires calculés en % des travaux)
-- **Taux d'honoraires** (si applicable, ex. 10% du montant des travaux)
-- **Durée de validité du devis** (par défaut : 3 mois)
-- **Conditions de paiement proposées** (échéancier type)
-- **Missions optionnelles** (prestations complémentaires proposées mais non incluses dans le prix de base)
+## Informations à collecter
+
+En plus de l'identité émetteur / client (`references/mentions-legales.md` §§ 0–1) :
+- **Objet du devis** : nature du projet (construction neuve, réhabilitation, extension, aménagement…), adresse, surface approximative, mission complète ou partielle.
+- **Mode de facturation** : forfait / par phase / temps passé / combiné.
+- **Base de rémunération** (fournie par l'utilisateur) :
+  - honoraires en % : taux et montant prévisionnel des travaux HT, et règle d'ajustement (forfait arrêté à l'APD, révision au montant définitif des travaux, ou aucune) ;
+  - forfait : montant HT ;
+  - temps passé : intervenants et taux horaires HT, volume d'heures estimé.
+- **Répartition par phase** (si mode par phase) : pourcentages choisis par l'architecte.
+- **Durée de validité du devis** : à demander (aucune durée légale par défaut).
+- **Échéancier de paiement** : à demander.
+- **Missions optionnelles / prestations exclues**.
+- **Frais annexes** (tirages, déplacements, débours) : inclus ou facturés en sus ?
 
 ## Structure du document
 
 ### En-tête
 
 ```
-DEVIS N° [D-AAAA-NNN]
+DEVIS N° [numéro]
 Date : [JJ/MM/AAAA]
-Validité : [durée, ex. 3 mois]
+Validité : [à préciser]
 Objet : [description courte de la mission]
 Projet : [nom et adresse du projet]
 ```
 
 ### 1. Objet de la mission
 
-Paragraphe décrivant la nature et le périmètre de la mission proposée : type de projet (construction neuve, réhabilitation, extension...), surface approximative, nature de la mission (complète, partielle, complémentaire).
+Paragraphe décrivant la nature et le périmètre de la mission : type de projet, surface approximative, nature de la mission (complète, partielle, complémentaire), phases incluses et exclues.
 
 ### 2. Détail des prestations
 
@@ -34,71 +39,76 @@ Paragraphe décrivant la nature et le périmètre de la mission proposée : type
 
 | Désignation | Montant HT |
 |-------------|-----------|
-| Mission complète de maîtrise d'œuvre pour [objet] | XX XXX,XX € |
+| Mission de maîtrise d'œuvre [complète / partielle] pour [objet] | X XXX,XX € |
 
 **Mode par phase**
 
+Ne retenir que les phases réellement incluses dans la mission. Libellés usuels (repris de la loi MOP, aujourd'hui intégrée au Code de la commande publique, et largement utilisés en marché privé) ; ajouter le cas échéant DIAG (diagnostic, en réhabilitation), PC/DPC (dossier de permis de construire, souvent isolé en marché privé), EXE (études d'exécution), OPC, etc.
+
 | Phase | Désignation | % honoraires | Montant HT |
 |-------|-------------|-------------|-----------|
-| ESQ | Esquisse — Études préliminaires | X% | X XXX,XX € |
-| APS | Avant-Projet Sommaire | X% | X XXX,XX € |
-| APD | Avant-Projet Définitif | X% | X XXX,XX € |
-| PRO | Projet — Études de projet | X% | X XXX,XX € |
-| DCE | Dossier de Consultation des Entreprises | X% | X XXX,XX € |
-| ACT | Assistance pour la passation des Contrats de Travaux | X% | X XXX,XX € |
-| VISA | Visa des études d'exécution | X% | X XXX,XX € |
-| DET | Direction de l'Exécution des contrats de Travaux | X% | X XXX,XX € |
-| AOR | Assistance aux Opérations de Réception | X% | X XXX,XX € |
-| | **Total honoraires** | **100%** | **XX XXX,XX €** |
+| ESQ | Esquisse | X % | X XXX,XX € |
+| APS | Avant-projet sommaire | X % | X XXX,XX € |
+| APD | Avant-projet définitif | X % | X XXX,XX € |
+| PRO | Études de projet | X % | X XXX,XX € |
+| DCE | Dossier de consultation des entreprises | X % | X XXX,XX € |
+| ACT | Assistance pour la passation des contrats de travaux | X % | X XXX,XX € |
+| VISA | Visa des études d'exécution | X % | X XXX,XX € |
+| DET | Direction de l'exécution des contrats de travaux | X % | X XXX,XX € |
+| AOR | Assistance aux opérations de réception | X % | X XXX,XX € |
+| | **Total honoraires** | **100 %** | **XX XXX,XX €** |
 
-Ces pourcentages sont indicatifs (l'utilisateur peut les personnaliser). Si applicable, ajouter : *"Base de calcul : montant prévisionnel des travaux de [MONTANT] € HT. Les honoraires seront ajustés au montant définitif des travaux à la réception."*
+Règles :
+- Les pourcentages sont **ceux de l'architecte**. Aucune répartition n'est réglementaire, ni en marché privé ni en marché public. Si l'utilisateur n'en a pas, lui demander s'il veut partir d'une proposition, présentée explicitement comme « exemple courant, non normatif, à ajuster » et soumise à sa validation avant génération.
+- Vérifier : somme des % = 100 % ; somme des montants = total (écart d'arrondi reporté sur la dernière phase).
+- Si honoraires en % des travaux, ajouter : *« Base de calcul : montant prévisionnel des travaux de [montant] € HT. »* puis la règle d'ajustement **choisie par l'utilisateur**, par ex. *« Le forfait de rémunération sera arrêté à l'issue de l'APD sur la base du coût prévisionnel des travaux »* ou *« Les honoraires seront ajustés au montant définitif des travaux »*. Ne pas imposer de règle par défaut. En marché public, la rémunération définitive est fixée selon les règles du Code de la commande publique et du marché (en principe par avenant après l'APD — à vérifier dans le CCAP).
 
 **Mode temps passé**
 
 | Intervenant | Taux horaire HT | Estimation heures | Montant estimé HT |
 |-------------|-----------------|-------------------|-------------------|
-| Architecte DPLG | XXX,XX € | XX h | X XXX,XX € |
-| Dessinateur / Projeteur | XXX,XX € | XX h | X XXX,XX € |
+| Architecte | [à préciser] € | XX h | X XXX,XX € |
+| [Collaborateur / dessinateur-projeteur] | [à préciser] € | XX h | X XXX,XX € |
 
-Mention : *"Facturation sur justificatif du temps passé. Le montant indiqué est une estimation non contractuelle."*
+Mention : *« Facturation sur justificatif du temps passé. Le volume d'heures indiqué est une estimation ; [préciser s'il s'agit d'un plafond ou non]. »*
 
 ### 3. Missions optionnelles (si applicable)
 
+Prestations proposées mais non incluses dans le prix de base (ex. OPC, relevé de l'existant, coordination d'études techniques confiées à des tiers). Ne lister que ce que l'utilisateur propose réellement ; les montants viennent de lui.
+
 | Désignation | Montant HT |
 |-------------|-----------|
-| Mission OPC (Ordonnancement, Pilotage, Coordination) | X XXX,XX € |
-| Relevé géomètre | X XXX,XX € |
-| Étude thermique RE2020 | X XXX,XX € |
+| [Mission optionnelle] | X XXX,XX € |
 
 ### 4. Récapitulatif
 
 ```
                     Sous-total HT prestations de base :    XX XXX,XX €
-                    Sous-total HT missions optionnelles :   X XXX,XX €
+                    Sous-total HT missions optionnelles :   X XXX,XX €  (si retenues)
                     ──────────────────────────────────────────────────
                     Total HT :                             XX XXX,XX €
-                    TVA 20% :                               X XXX,XX €
+                    TVA [taux] % :                          X XXX,XX €
                     ══════════════════════════════════════════════════
                     Total TTC :                            XX XXX,XX €
 ```
 
+Si l'architecte est en franchise en base : pas de ligne TVA, total = HT, mention *« TVA non applicable, art. 293 B du CGI »*.
+
 ### 5. Conditions de paiement
 
-Échéancier proposé (exemple pour mode par phase) :
+Échéancier **défini par l'utilisateur**. Gabarit :
 
-| Échéance | Phase / Événement | % | Montant TTC |
-|----------|-------------------|---|------------|
-| À la signature | Acompte | 30% | X XXX,XX € |
-| Validation APS | Situation n°1 | 20% | X XXX,XX € |
-| Dépôt PC | Situation n°2 | 20% | X XXX,XX € |
-| Début chantier | Situation n°3 | 20% | X XXX,XX € |
-| Réception | Solde | 10% | X XXX,XX € |
+| Échéance | Phase / Événement | % du total | Montant TTC |
+|----------|-------------------|-----------|------------|
+| [événement] | [Acompte / Situation n° X / Solde] | X % | X XXX,XX € |
+| … | … | … | … |
+| | **Total** | **100 %** | **XX XXX,XX €** |
 
-Voir `references/mentions-legales.md` pour les mentions obligatoires (délai de paiement, escompte, pénalités de retard).
+Vérifier que la somme des % = 100 % et la cohérence avec les phases (les situations suivent l'avancement réel). Ajouter le délai de paiement des factures et, pour un client professionnel, les mentions de pénalités et d'indemnité de 40 € (`references/mentions-legales.md` § 3). **Client public** : pas d'acompte à la signature (rien n'est payé avant service fait) ; seule une avance est possible, selon le CCAP et le Code de la commande publique (§ 6 du même fichier).
 
-### 6. Conditions générales
+### 6. Conditions générales (points à couvrir)
 
-Périmètre de la mission (inclus/exclu), conditions de modification du devis, propriété intellectuelle des plans et documents, assurance professionnelle (décennale + RC pro), tribunal compétent en cas de litige.
+Périmètre de la mission (inclus / exclu), conditions de modification (avenant), propriété intellectuelle et droit d'auteur sur les plans et documents, assurance professionnelle (attestation jointe), médiateur de la consommation et droit de rétractation éventuel (client particulier), règlement des litiges (saisine préalable du conseil régional de l'Ordre si prévue, juridiction compétente). Rédiger à partir des choix de l'utilisateur ; signaler `[à préciser]` sinon.
 
 ### 7. Acceptation
 
@@ -115,6 +125,6 @@ Signature :                             Signature :
 
 ## Exemple de prompt utilisateur et réponse attendue
 
-**Utilisateur** : "Fais-moi un devis pour la mission de maîtrise d'œuvre complète de la rénovation Martin. Montant travaux estimé 150 000€. Mes honoraires sont à 10% des travaux, répartis par phase."
+**Utilisateur** : « Fais-moi un devis pour la mission de maîtrise d'œuvre complète de la rénovation Martin. Montant travaux estimé 150 000 € HT. Mes honoraires sont à 10 % des travaux, répartis par phase. »
 
-**Claude** : génère un devis avec les 9 phases, calcul automatique des montants (15 000€ HT total), TVA, TTC, échéancier de paiement, et toutes les mentions obligatoires. Demande les infos émetteur si pas encore fournies.
+**Claude** : le taux de 10 % est celui fourni par l'utilisateur → total honoraires 15 000,00 € HT. Avant de générer, demande : la répartition par phase (ou propose un exemple non normatif à valider), la règle d'ajustement des honoraires, la durée de validité, l'échéancier, le type de client (particulier ici → médiateur, rétractation si signature hors agence) et les informations émetteur manquantes. Génère ensuite le devis avec les champs encore inconnus en `[à préciser]`.

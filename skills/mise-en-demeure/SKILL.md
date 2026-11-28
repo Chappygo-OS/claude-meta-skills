@@ -1,74 +1,89 @@
 ---
 name: mise-en-demeure
-description: Generates a French graduated unpaid-invoice follow-up letter (.docx) for architects — level 1 amicable reminder, level 2 formal mise en demeure (LRAR, triggers late-payment interest), or level 3 pre-litigation notice. Calculates late-payment penalties per Code de commerce. Use when the user mentions mise en demeure, relance, impayé, facture impayée, recouvrement, or "le client ne paie pas".
+description: Generates a French graduated unpaid-invoice follow-up letter (.docx) for architects — level 1 amicable reminder, level 2 firm reminder, level 3 formal mise en demeure (LRAR, starts statutory interest), level 4 notice of judicial follow-up with the available procedures (injonction de payer, conciliateur, petites créances). Adapts amounts and wording to the client type (particulier/consommateur, professional, public buyer). Use when the user mentions mise en demeure, relance, impayé, facture impayée, recouvrement, or "le client ne paie pas".
 ---
 
 # Mise en Demeure / Relance Impayés
 
-A graduated 3-level escalation for unpaid invoices. Always start at the lowest level appropriate to the situation — don't jump straight to pre-litigation language for a first reminder.
+A graduated 4-level escalation for unpaid invoices. Start at the lowest level that fits the situation and keep a courteous, factual tone — a client relationship is often still ongoing.
 
 ## Usage
 
 ```
-/mise-en-demeure [invoice details, days overdue, prior reminders sent, desired level]
+/mise-en-demeure [client type, invoice details, days overdue, prior reminders sent, desired level]
 ```
 
 Examples:
 ```
-/mise-en-demeure Facture F-2025-004, échue depuis 10 jours, aucune relance envoyée — niveau 1
-/mise-en-demeure Facture F-2025-004, mise en demeure du 1er mars restée sans réponse — niveau 3
+/mise-en-demeure Particulier, facture n° [N°] échue depuis 10 jours, aucune relance — niveau 1
+/mise-en-demeure SCI, mise en demeure LRAR du [date] restée sans réponse — niveau 4
 ```
 
-**Not for**: the invoice itself (use `/facture-situation` or `/facture-solde`) — this skill only handles the follow-up once an invoice is already overdue.
+**Not for**: the invoice itself (use `/facture-situation` or `/facture-solde`) — this skill only handles the follow-up once an invoice is overdue.
 
 ## Instructions for Claude
 
-### Step 1 — Determine the right level
+### Step 1 — Collect the information up front
 
-Read `references/niveaux-relance.md` for the full escalation logic:
+Ask in one grouped message:
+- **Type de client** : particulier (consommateur) / professionnel ou personne morale privée / acheteur public — this decides which penalties can be claimed.
+- Facture(s) : numéro, date, montant TTC, échéance ; montant déjà réglé éventuel.
+- Contrat : date, clause de paiement, taux de pénalité ou d'intérêt prévu.
+- Historique des relances (dates, modes) et éventuelle contestation du client (désaccord sur la prestation ≠ simple retard).
+- Niveau souhaité et délai accordé.
 
-- **Niveau 1 — Relance amiable**: 7-15 days overdue, courteous tone, email or simple letter.
-- **Niveau 2 — Mise en demeure formelle**: 15-30 days overdue (or after an unanswered niveau 1), firm/formal/legal tone, sent LRAR (recommandé avec AR) — this is what legally triggers late-payment interest (art. 1231-6 Code civil).
-- **Niveau 3 — Pré-contentieux**: 30+ days after an unanswered mise en demeure, very formal, mentions judicial procedure, sent LRAR.
+Never invent amounts, dates, rates or reference numbers — use `[à préciser]`.
 
-Never skip straight to a harsher level than the situation calls for.
+### Step 2 — Determine the right level
 
-### Step 2 — Collect the information
+Read `references/niveaux-relance.md` for the escalation logic and letter templates:
 
-Facture(s) concernée(s) (numéro, date, montant, échéance), montant total dû (capital + pénalités éventuelles), historique des relances précédentes (dates, modes), niveau de relance souhaité, délai accordé pour le paiement (généralement 8 ou 15 jours).
+1. **Relance amiable** — shortly after the due date, courteous, email or letter, assumes an oversight.
+2. **Relance ferme** — no reply to level 1, firm but non-legal tone, recalls contractual terms, proposes a call or a payment plan.
+3. **Mise en demeure** — LRAR, formal demand with a deadline; starts statutory interest (art. 1231-6 and 1344-1 C. civ.) and is the usual prerequisite before going to court.
+4. **Suite judiciaire** — last notice announcing the concrete next step, plus a guidance note for the user (not sent to the client) on procedures.
 
-### Step 3 — Calculate penalties (niveau 2 and 3 only)
+Do not jump levels unless the user explains why (e.g. client openly refuses to pay). If the client **disputes the work**, suggest dialogue, médiation or conciliation ordinale before escalating.
+
+### Step 3 — Calculate what can be claimed (levels 3 and 4)
+
+Read `references/cadre-juridique.md`, section by client type:
+
+- **Professional client**: late-payment penalties due automatically from the due date at the contractual rate (min. 3 × the legal interest rate; if no rate in the contract: ECB rate + 10 points), plus a fixed 40 € recovery indemnity per invoice (art. L441-10, D441-5 C. com.).
+- **Consumer client**: no 40 € indemnity, no L441-10 penalties; interest at the legal rate (rate for individuals, published every six months — check the current one) from the date of receipt of the mise en demeure, or a contractual rate if one was agreed. Amicable collection costs cannot be charged to the client.
+- **Public buyer**: moratorium interest and the 40 € indemnity are due automatically under the Code de la commande publique; chase the ordonnateur service and, if needed, the comptable public.
 
 ```
-Pénalités de retard = Montant TTC × (Taux annuel / 365) × Nombre de jours de retard
-Indemnité forfaitaire = 40,00 € (fixe, par facture impayée)
+Intérêts ou pénalités = Montant TTC impayé × Taux annuel × Nombre de jours de retard / 365
+Indemnité forfaitaire (client professionnel ou public uniquement) = 40,00 € par facture
 ```
 
-Legal minimum rate is 3 × the ECB rate; in practice, the contractual rate is often set between 10% and 15% annual.
+Show the calculation inputs (rate, start date, days) so the user can check them.
 
 ### Step 4 — Build the letter
 
-Read `references/niveaux-relance.md` for the exact letter structure and phrasing at each level.
+Use the template for the chosen level in `references/niveaux-relance.md`, with the client-type variant.
 
 ### Step 5 — Generate the file
 
-Default output is **.docx** using the platform's `docx` skill/capability. Name the file `MiseEnDemeure-[NomClient]-[Date].docx`. For niveau 2 and 3, note prominently that the letter must be sent **LRAR (lettre recommandée avec accusé de réception)**.
+Default output is **.docx** using the platform's `docx` skill/capability. Name the file `MiseEnDemeure-[NomClient]-[Date].docx`. For levels 3 and 4, state prominently that the letter must be sent **en lettre recommandée avec accusé de réception (LRAR)** (or by commissaire de justice) and kept with proof of delivery.
 
 ### Step 6 — Report
 
-State the level used, the amount claimed (with penalties if applicable), and the deadline given. For niveau 3, remind the user to consult a lawyer before engaging actual judicial proceedings if amounts are significant.
+State the level used, the amounts claimed (and their legal basis), the deadline given, remaining `[à préciser]`, and the next level if no payment. Remind the user to reread the letter before sending; for level 4, recommend a lawyer or a commissaire de justice if the amount is significant, and flag the limitation period (2 years against a consumer, 5 years otherwise).
 
 ## What this skill does not do
 
 - Does not threaten a procedure the user doesn't actually intend to pursue.
-- Does not skip niveau 2 (mise en demeure) before any judicial step — it's a required legal prerequisite.
+- Does not claim amounts the law excludes for the client type (40 € indemnity or recovery costs against a consumer).
+- Does not skip the mise en demeure before a court claim: it is not always a strict legal prerequisite (e.g. injonction de payer), but it starts interest, proves the claim and is expected by judges.
 
 ## Skill integrations
 
 - **`/facture-situation`** / **`/facture-solde`** — the unpaid invoice(s) this letter chases.
-- **`/contrat-moe`** — persistent non-payment after an unanswered mise en demeure is contractual grounds for termination (Article 9 of the contract).
+- **`/contrat-moe`** — persistent non-payment after an unanswered mise en demeure can be contractual grounds for termination (résiliation clause of the contract).
 
 ## Reference files
 
-- `references/niveaux-relance.md` — full escalation strategy, exact letter templates for all 3 levels, and the penalty calculation formula.
+- `references/niveaux-relance.md` — escalation strategy, letter templates for all 4 levels with client-type variants, and the judicial-options guidance note.
 - `references/cadre-juridique.md` — the legal framework behind these documents (shared across the archi-contrats family of skills).
