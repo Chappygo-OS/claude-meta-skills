@@ -37,7 +37,7 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/avenant-contrat` | `/avenant-contrat [référence contrat, modification]` | Génère un avenant modifiant un contrat existant (.docx). |
 | `/mise-en-demeure` | `/mise-en-demeure [facture, retard]` | Génère une relance graduée pour facture impayée (.docx). |
 | `/permis-construire` | `/permis-construire [projet, zone ABF ?]` | Génère les documents d'appui pour un PC/PCMI : checklist, notice, bordereau. |
-| `/declaration-prealable` | `/declaration-prealable [nature des travaux]` | Génère les documents d'appui pour une DP/DPMI : checklist, notice. |
+| `/declaration-prealable` | `/declaration-prealable [nature des travaux]` | Génère les documents d'appui pour une déclaration préalable (Cerfa 16702 / 16703) : checklist, notice. |
 | `/permis-demolir` | `/permis-demolir [bâtiment à démolir, motifs]` | Génère les documents d'appui pour un PD : checklist, notice de démolition. |
 | `/permis-amenager` | `/permis-amenager [lotissement, lots]` | Génère les documents d'appui pour un PA : checklist, notice de présentation. |
 
@@ -302,7 +302,7 @@ Le cycle complet de facturation d'une mission de maîtrise d'œuvre en France : 
 
 ### `/contrat-moe`, `/lettre-mission`, `/avenant-contrat`, `/mise-en-demeure` — Relations contractuelles d'architecte *(niche métier — architectes)*
 
-Le cycle contractuel complet d'un architecte en France : contrat de maîtrise d'œuvre complet (mode Ordre ou personnalisé), lettre de mission pour les engagements courts, avenant pour toute modification en cours de mission, et relance graduée en 3 niveaux pour les impayés (jusqu'à la mise en demeure LRAR). Clauses adaptées par type de projet (neuf, réhabilitation, extension, aménagement intérieur).
+Le cycle contractuel complet d'un architecte en France : contrat de maîtrise d'œuvre complet (personnalisé selon le client et le projet, avec renvoi aux contrats-types de l’Ordre), lettre de mission pour les engagements courts, avenant pour toute modification en cours de mission, et relance graduée en 4 niveaux pour les impayés (jusqu'à la mise en demeure LRAR). Clauses adaptées par type de projet (neuf, réhabilitation, extension, aménagement intérieur).
 
 > **À utiliser quand :** vous engagez, modifiez, ou devez faire respecter une mission d'architecte.
 
@@ -312,7 +312,7 @@ Le cycle contractuel complet d'un architecte en France : contrat de maîtrise d'
 
 ### `/permis-construire`, `/declaration-prealable`, `/permis-demolir`, `/permis-amenager` — Dossiers d'urbanisme *(niche métier — architectes)*
 
-Les documents d'appui pour monter un dossier d'urbanisme en France — checklist des pièces personnalisée et notice descriptive pour chaque type de procédure (PC/PCMI, DP/DPMI, permis de démolir, permis d'aménager). Ne remplit pas les formulaires CERFA et ne produit pas les plans — seulement les documents de support (notice, checklist, bordereau). Prend en compte les spécificités zone ABF.
+Les documents d'appui pour monter un dossier d'urbanisme en France — checklist des pièces personnalisée et notice descriptive pour chaque type de procédure (PC/PCMI, déclaration préalable, permis de démolir, permis d'aménager). Ne remplit pas les formulaires CERFA et ne produit pas les plans — seulement les documents de support (notice, checklist, bordereau). Prend en compte les spécificités zone ABF.
 
 > **À utiliser quand :** vous montez un dossier de permis ou de déclaration et devez produire la checklist et la notice qui l'accompagnent.
 

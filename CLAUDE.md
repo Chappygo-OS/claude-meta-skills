@@ -69,7 +69,7 @@ Reference files are named semantically (e.g. `frameworks.md`, `templates.md`, `p
 | `avenant-contrat` | `/avenant-contrat` | French architect contract amendment (.docx) |
 | `mise-en-demeure` | `/mise-en-demeure` | French graduated unpaid-invoice follow-up (.docx) |
 | `permis-construire` | `/permis-construire` | French PC/PCMI support documents: checklist, notice, bordereau |
-| `declaration-prealable` | `/declaration-prealable` | French DP/DPMI support documents: checklist, notice |
+| `declaration-prealable` | `/declaration-prealable` | French déclaration préalable support documents: checklist, notice |
 | `permis-demolir` | `/permis-demolir` | French demolition permit support documents: checklist, notice |
 | `permis-amenager` | `/permis-amenager` | French land-development permit support documents: checklist, notice |
 

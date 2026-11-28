@@ -1,116 +1,125 @@
 # Séquencement d'un chantier — repères pour ordonnancer les lots
 
-Document de référence à lire pour reconstituer l'enchaînement des travaux et
-estimer les durées. À adapter au projet : ce sont des repères de maîtrise
-d'œuvre, pas des règles figées. Les durées dépendent fortement de la taille et
-de la complexité du projet.
+Repères de maîtrise d'œuvre pour reconstituer l'enchaînement des travaux et
+proposer des durées **quand les pièces du projet ne les donnent pas**. Ce ne
+sont pas des règles : l'ordre réel dépend du système constructif, du
+découpage en lots du marché, du phasage et des entreprises. Toute valeur tirée
+de ce document est une **hypothèse** à inscrire dans `hypotheses` du
+`config.json` et à faire valider par l'utilisateur.
 
-## 1. Ordre technique de principe (bâtiment neuf)
+## 0. Ce qu'il faut savoir avant de séquencer
 
-L'enchaînement suit la logique « du gros au fin », avec deux jalons structurants
-(hors d'eau, hors d'air) qui conditionnent le démarrage du second œuvre.
+Demander (ou lire dans les pièces) :
+- **Neuf, extension ou réhabilitation / rénovation** — l'ordre diffère fortement (§ 1 et § 2).
+- **Système constructif** : maçonnerie / béton, ossature bois, structure métallique, toiture en pente (charpente + couverture) ou toiture-terrasse (étanchéité).
+- **Type d'opération** : maison individuelle, logements collectifs, ERP, tertiaire, équipement — et site occupé ou non.
+- **Découpage** : lots séparés (numéros et intitulés du marché), entreprise générale, ou macro-lots. Utiliser la numérotation du marché, jamais une numérotation type.
+- **Période de préparation** prévue au marché (études d'exécution, visas, approvisionnements) avant les travaux.
 
-1. **Installation de chantier** (clôture, base vie, panneau) — présente sur
-   toute la durée. Repli en fin de chantier.
-2. **VRD / terrassement préalable** : décapage, fouilles en masse, réseaux
-   humides sous bâtiment, attentes. (Le VRD se termine par les finitions :
-   voirie, bordures, espaces verts, en fin de chantier.)
-3. **Gros œuvre** : fondations → dallage → élévations / structure verticale →
-   structure horizontale / chaînages. → *jalon : fin du gros œuvre*.
-4. **Charpente** (bois ou métal).
-5. **Couverture** + zinguerie + évacuations EP. → **jalon : HORS D'EAU**.
-6. **Menuiseries extérieures** (pose) + occultations. → **jalon : HORS D'AIR**
-   (le bâtiment est clos : le second œuvre peut démarrer à l'abri).
-7. **Second œuvre** (après hors d'air) :
-   - Réseaux en attente : électricité, plomberie, chauffage, VMC — **avant**
-     fermeture des cloisons/doublages.
-   - Cloisons / doublages / isolation.
-   - Plafonds suspendus.
-   - Menuiseries intérieures (blocs-portes, habillages).
-   - Carrelages / faïences, puis chapes/sols souples.
-   - Peinture / revêtements muraux (toile de verre).
-   - Finitions techniques : appareillage électrique, pose des sanitaires,
-     radiateurs, mise en service, essais (CONSUEL pour l'électricité).
-8. **VRD de finition** : voirie, bordures, emmarchements, espaces verts.
-9. **Nettoyage** de fin de chantier (tous lots).
-10. **OPR / Réception (AOR)** puis levée des réserves.
+## 1. Ordre technique de principe — construction neuve
 
-## 2. Antériorités classiques (qui attend quoi)
+Logique « du gros au fin », avec deux jalons qui conditionnent le second œuvre
+(hors d'eau, hors d'air).
 
-- Charpente **après** gros œuvre (murs/arase prêts).
-- Couverture **après** charpente.
-- Menuiseries extérieures **après** hors d'eau (et appuis/maçonnerie prêts).
+1. **Préparation / installation de chantier** (clôture, base vie, panneau) — présente sur toute la durée ; repli en fin de chantier.
+2. **Terrassement / VRD préalable** : décapage, fouilles, réseaux enterrés, attentes.
+3. **Gros œuvre / structure** : fondations → dallage ou plancher bas → structure verticale → planchers / chaînages. → *jalon : fin du gros œuvre / clos structurel*.
+4. **Toiture** :
+   - en pente : charpente puis couverture + zinguerie + évacuations EP ;
+   - toiture-terrasse : étanchéité (souvent dès la dalle haute coulée).
+   → **jalon : HORS D'EAU**.
+5. **Menuiseries extérieures** + occultations (et façades / bardage selon le projet). → **jalon : HORS D'AIR** (bâtiment clos).
+6. **Second œuvre** (après hors d'air) :
+   - réseaux en attente (électricité, plomberie, CVC, ventilation) **avant** fermeture des cloisons et doublages ;
+   - cloisons / doublages / isolation ;
+   - plafonds (après passage des réseaux en plafond) ;
+   - chapes, menuiseries intérieures ;
+   - revêtements de sols durs (carrelage) et faïences ;
+   - peinture / revêtements muraux ;
+   - sols souples (en général après peinture) ;
+   - finitions techniques : appareillage, équipements sanitaires, émetteurs, mise en service, essais.
+7. **Ascenseur, équipements spécifiques** selon délais d'approvisionnement.
+8. **VRD de finition / aménagements extérieurs** : voirie, bordures, espaces verts.
+9. **Nettoyage** de fin de chantier.
+10. **OPR, puis réception** (prononcée par le maître d'ouvrage) ; levée des réserves ensuite.
+
+Variantes à respecter : en ossature bois ou métal, la structure, la toiture et
+les menuiseries s'enchaînent plus vite et le hors d'air arrive plus tôt ; en
+préfabrication, le chemin critique passe souvent par les études et la
+fabrication en atelier.
+
+## 2. Ordre technique de principe — réhabilitation / rénovation
+
+1. **Diagnostics préalables** à obtenir avant tout démarrage : repérage amiante avant travaux et, selon l'âge et l'usage du bâtiment, plomb ou autres — en cas de présence, prévoir le désamiantage (entreprise certifiée, plan de retrait, délais réglementaires de transmission) **avant** démolitions. Ne pas estimer ces délais sans les pièces : `[à préciser]`.
+2. **Installation de chantier, protections**, et en site occupé : phasage, cloisonnement, accès séparés.
+3. **Curage / dépose / démolitions**.
+4. **Confortements et reprises structurelles** (étaiement, reprises en sous-œuvre, ouvertures dans murs porteurs, renforcement de planchers) — souvent sur le chemin critique.
+5. **Clos et couvert** : couverture / étanchéité, menuiseries extérieures, façades / ITE.
+6. **Second œuvre et lots techniques** dans le même ordre qu'en neuf (§ 1, point 6), en tenant compte des existants conservés.
+7. **Nettoyage, OPR, réception** — éventuellement par phases si le marché prévoit des réceptions partielles.
+
+Les aléas de découverte (réseaux, structure, pollution) sont plus fréquents :
+provisionner une marge et l'écrire dans les hypothèses.
+
+## 3. Antériorités classiques (qui attend quoi)
+
+- Toiture **après** structure prête à la recevoir.
+- Menuiseries extérieures **après** hors d'eau (et appuis / tableaux prêts).
 - Cloisons et second œuvre **après** hors d'air.
-- Réseaux en attente **avant** fermeture des doublages/cloisons (sinon reprise).
-- Carrelage/faïence **avant** peinture (protéger, puis peindre).
+- Réseaux en attente **avant** fermeture des doublages / cloisons (sinon reprise).
 - Plafonds **après** passage des réseaux en plafond.
-- Appareillage et mise en service **en toute fin**, après peinture.
-- VRD finition **après** hors d'air (éviter de dégrader les abords en phase GO).
+- Carrelage / faïence **avant** peinture de finition, sols souples **après** peinture (usage courant, à adapter).
+- Appareillage et mise en service **en fin**, après peinture.
+- VRD de finition **après** les phases lourdes (éviter de dégrader les abords).
 
-## 3. Lots fréquemment scindés en plusieurs interventions
+## 4. Lots souvent scindés en plusieurs interventions
 
-- **Lot technique (élec / plomberie / CVC)** : 1ʳᵉ passe (réseaux en attente) +
-  2ᵉ passe (appareillage, finitions, mise en service).
-- **Lot gros œuvre** : gros œuvre en début, carrelages/faïences en finitions
-  (souvent un sous-article du même lot).
-- **VRD** : terrassement/réseaux au début, voirie/espaces verts à la fin.
+- **Lots techniques (électricité / plomberie / CVC)** : 1ʳᵉ passe (réseaux en attente, incorporations dans le gros œuvre si besoin) + 2ᵉ passe (appareillage, finitions, mise en service).
+- **VRD** : terrassement / réseaux au début, voirie / espaces verts à la fin.
+- **Menuiseries intérieures** : huisseries posées avec les cloisons, portes et habillages en finition.
 
-## 4. Durées indicatives (à confirmer par l'OPC / les entreprises)
+Le contenu exact de chaque lot dépend du CCTP : le vérifier (ex. le carrelage
+peut être un lot propre ou rattaché à un autre lot selon le marché).
 
-Pour un **petit bâtiment** (logement, extension, 1–2 classes, ~100–250 m²) :
+## 5. Ordres de grandeur (seulement à défaut de données du projet)
 
-| Poste | Durée indicative |
-|-------|------------------|
-| Installation | 1 sem. (puis présence continue) |
-| Terrassement / VRD préalable | 1–2 sem. |
-| Fondations | 1–2 sem. |
-| Dallage | 1 sem. |
-| Élévations / structure | 2–3 sem. |
-| Charpente | 1–2 sem. |
-| Couverture | 1–2 sem. |
-| Menuiseries extérieures | 1–2 sem. |
-| Cloisons / doublages / isolation | 2–3 sem. |
-| Réseaux techniques (1ʳᵉ passe) | 2–3 sem. |
-| Plafonds | 1–2 sem. |
-| Menuiseries intérieures | 1–2 sem. |
-| Carrelage / faïence | 1–2 sem. |
-| Peinture / toile de verre | 2–3 sem. |
-| Finitions techniques (2ᵉ passe) | 1–2 sem. |
-| VRD finition | 1–3 sem. |
-| Nettoyage + réception | 1–2 sem. |
+Ne pas présenter ces fourchettes comme des durées de référence : elles varient
+avec la surface, le système constructif, l'effectif des entreprises, les
+approvisionnements et la saison. Les utiliser uniquement pour une première
+esquisse, les inscrire dans `hypotheses` et demander leur validation.
 
-Total typique : **~4 à 6 mois** (16–24 semaines calendaires) pour ce gabarit.
-Pour un projet plus grand (R+1/R+2, ERP, plusieurs centaines de m²), augmenter
-chaque poste et compter **8–14 mois**.
+| Opération (ordre de grandeur, hors préparation) | Durée indicative de travaux |
+|-------------------------------------------------|-----------------------------|
+| Petite extension, rénovation d'un logement | quelques semaines à ~4 mois |
+| Maison individuelle neuve | ~6 à 12 mois |
+| Petit bâtiment neuf (ERP / tertiaire de quelques centaines de m²) | ~6 à 12 mois |
+| Opération plus importante (logements collectifs, R+2 et plus) | souvent > 12 mois |
 
-## 5. Contraintes calendaires à toujours interroger
+Les durées par lot doivent venir en priorité des devis, des marchés (délais
+d'exécution par lot), de l'OPC ou des entreprises.
 
-- **Congés du bâtiment** : en France, fermeture quasi générale ~2 à 3 semaines
-  en **août** (souvent semaines 32–34). À provisionner dès qu'un démarrage
-  estival est annoncé — marquer ces semaines en pause (`conges`).
-- **Période hivernale / intempéries** : gros œuvre, couverture et VRD sensibles
-  (gel, pluie). Provisionner des aléas si le planning traverse décembre–février.
-- **Jours fériés** : 1ᵉʳ janv., lundi de Pâques, 1ᵉʳ et 8 mai, Ascension,
-  Pentecôte, 14 juillet, 15 août, 1ᵉʳ et 11 nov., 25 déc.
-- **Délais d'approvisionnement longs** : menuiseries alu/bois sur mesure,
-  charpente, ascenseur, équipements spécifiques — commander tôt, parfois 8–12
-  semaines. À refléter par un décalage de la pose.
-- **Site occupé** : école/ERP en activité, logement habité → phasage,
-  interventions hors présence du public, nuisances (bruit, poussière).
-- **Ordre imposé par le marché** ou contraintes de coactivité entre entreprises.
+## 6. Contraintes calendaires à toujours interroger
 
-## 6. Jalons à faire figurer
+- **Congés et fermetures** : beaucoup d'entreprises du bâtiment ferment quelques semaines en été (souvent en août) et pendant les fêtes de fin d'année ; les dates varient selon les entreprises et les régions → **demander**, ne pas supposer. Marquer les semaines confirmées dans `conges`.
+- **Intempéries** : gros œuvre, toiture, façades et VRD sont sensibles (gel, pluie, vent). Provisionner une marge si le planning traverse l'hiver, et l'écrire dans les hypothèses. Le nombre de jours d'intempéries contractuels relève du marché (`[à préciser]`).
+- **Jours fériés** (métropole) : 1ᵉʳ janvier, lundi de Pâques, 1ᵉʳ mai, 8 mai, Ascension, lundi de Pentecôte, 14 juillet, 15 août, 1ᵉʳ novembre, 11 novembre, 25 décembre ; en Alsace-Moselle s'ajoutent le Vendredi saint et le 26 décembre ; jours fériés spécifiques en outre-mer.
+- **Délais d'approvisionnement** : menuiseries sur mesure, charpente / structure préfabriquée, ascenseur, équipements techniques — demander les délais aux entreprises et décaler la pose en conséquence.
+- **Site occupé** (logement habité, ERP ou bureaux en activité) : phasage, interventions bruyantes en horaires contraints, maintien des accès et de la sécurité incendie.
+- **Ordre ou délais imposés par le marché**, coactivité, contraintes de voisinage ou de voirie (arrêtés d'occupation du domaine public).
+- **Contrôles et mises en service** : essais, attestations et visites réglementaires éventuelles (ex. attestation de conformité électrique pour la mise en service d'une installation neuve ; commission de sécurité pour un ERP avant ouverture) — à placer avant la date d'usage visée.
 
-- Démarrage du chantier (type `cle`).
-- Fin du gros œuvre (`cle`).
-- Hors d'eau (`cle`).
+## 7. Jalons à faire figurer (selon le projet)
+
+- Démarrage du chantier (`cle`).
+- Fin du gros œuvre / de la structure (`cle`).
+- Hors d'eau (`cle`) — en neuf ou si la toiture est reprise.
 - Hors d'air (`cle`).
-- Congés / fermeture éventuelle (`conges`).
-- Réception – AOR (`reception`).
+- Semaines fermées (`conges`).
+- OPR et réception (`reception`) — la date de réception est une décision du maître d'ouvrage : la noter « prévisionnelle ».
 
-## 7. Cas « dossier de consultation » (DCE)
+## 8. Cas « dossier de consultation » (DCE)
 
-Si la source est un CCTP/DPGF de consultation, les **entreprises ne sont pas
+Si la source est un CCTP / DPGF de consultation, les **entreprises ne sont pas
 encore désignées** : renseigner « À désigner » dans la colonne *Entreprise* et
-le signaler dans la notice. Les noms seront ajoutés dès réception des
-devis/marchés.
+le signaler dans les hypothèses. Les noms et durées seront mis à jour dès la
+signature des marchés.
