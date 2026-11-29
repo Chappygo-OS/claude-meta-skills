@@ -34,6 +34,17 @@ SKILLS = [
     "declaration-prealable",
     "permis-demolir",
     "permis-amenager",
+    # Architectural images (ChatGPT / Nano Banana)
+    "controler-image-ia",
+    "rendu-esquisse",
+    "avant-apres-renovation",
+    "insertion-paysagere-permis",
+    "interieur-ambiance",
+    "variantes-materiaux-lumiere",
+    "plan-vers-vue-3d",
+    "habiller-image",
+    "planche-presentation",
+    "images-reseaux-sociaux",
     # Marketing Specialist pack (free tier only — premium skills are
     # distributed via educasium.com, not this public repo)
     "market-quick",

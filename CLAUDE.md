@@ -72,6 +72,16 @@ Reference files are named semantically (e.g. `frameworks.md`, `templates.md`, `p
 | `declaration-prealable` | `/declaration-prealable` | French déclaration préalable support documents: checklist, notice |
 | `permis-demolir` | `/permis-demolir` | French demolition permit support documents: checklist, notice |
 | `permis-amenager` | `/permis-amenager` | French land-development permit support documents: checklist, notice |
+| `controler-image-ia` | `/controler-image-ia` | French architectural image skill (ChatGPT / Nano Banana): Checks an AI image before use: fidelity, mentions, archive, verdict |
+| `rendu-esquisse` | `/rendu-esquisse` | French architectural image skill (ChatGPT / Nano Banana): Sketch or model screenshot → faithful intent image |
+| `avant-apres-renovation` | `/avant-apres-renovation` | French architectural image skill (ChatGPT / Nano Banana): Existing photo → renovation before/after, same camera |
+| `insertion-paysagere-permis` | `/insertion-paysagere-permis` | French architectural image skill (ChatGPT / Nano Banana): PC6/DP6 insertion: AI prepares and blends, real PC7/PC8 photos |
+| `interieur-ambiance` | `/interieur-ambiance` | French architectural image skill (ChatGPT / Nano Banana): Mood board → interior view, or room restyle |
+| `variantes-materiaux-lumiere` | `/variantes-materiaux-lumiere` | French architectural image skill (ChatGPT / Nano Banana): Material, season, time and night variants on one view |
+| `plan-vers-vue-3d` | `/plan-vers-vue-3d` | French architectural image skill (ChatGPT / Nano Banana): Plan or elevation → concept axonometric or aerial view |
+| `habiller-image` | `/habiller-image` | French architectural image skill (ChatGPT / Nano Banana): People, local vegetation and vehicles at the right scale |
+| `planche-presentation` | `/planche-presentation` | French architectural image skill (ChatGPT / Nano Banana): Competition or client board, rules checked |
+| `images-reseaux-sociaux` | `/images-reseaux-sociaux` | French architectural image skill (ChatGPT / Nano Banana): Social media images: formats, AI notice, project status |
 
 ## Skill integration chains
 

@@ -40,6 +40,16 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/declaration-prealable` | `/declaration-prealable [nature des travaux]` | Génère les documents d'appui pour une déclaration préalable (Cerfa 16702 / 16703) : checklist, notice. |
 | `/permis-demolir` | `/permis-demolir [bâtiment à démolir, motifs]` | Génère les documents d'appui pour un PD : checklist, notice de démolition. |
 | `/permis-amenager` | `/permis-amenager [lotissement, lots]` | Génère les documents d'appui pour un PA : checklist, notice de présentation. |
+| `/controler-image-ia` | `/controler-image-ia [image ou demande]` | Contrôle une image IA avant usage : fidélité au projet, mentions, archivage, verdict. |
+| `/rendu-esquisse` | `/rendu-esquisse [image ou demande]` | Esquisse ou capture de maquette → image d’intention fidèle. |
+| `/avant-apres-renovation` | `/avant-apres-renovation [image ou demande]` | Photo existante → avant/après de rénovation, même cadrage. |
+| `/insertion-paysagere-permis` | `/insertion-paysagere-permis [image ou demande]` | Insertion PC6/DP6 : l’IA prépare et fond, photos PC7/PC8 réelles. |
+| `/interieur-ambiance` | `/interieur-ambiance [image ou demande]` | Planche d’ambiance → vue intérieure, ou restyle d’une pièce. |
+| `/variantes-materiaux-lumiere` | `/variantes-materiaux-lumiere [image ou demande]` | Variantes de matériaux, saisons, heures et nuit sur une même vue. |
+| `/plan-vers-vue-3d` | `/plan-vers-vue-3d [image ou demande]` | Plan ou élévation → axonométrie ou vue aérienne d’intention. |
+| `/habiller-image` | `/habiller-image [image ou demande]` | Personnages, végétation locale et véhicules à la bonne échelle. |
+| `/planche-presentation` | `/planche-presentation [image ou demande]` | Planche de concours ou client, règlement vérifié. |
+| `/images-reseaux-sociaux` | `/images-reseaux-sociaux [image ou demande]` | Images pour les réseaux : formats, mention IA, statut du projet. |
 
 ---
 
@@ -87,6 +97,16 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/declaration-prealable` | [declaration-prealable.zip](dist/declaration-prealable.zip) |
 | `/permis-demolir` | [permis-demolir.zip](dist/permis-demolir.zip) |
 | `/permis-amenager` | [permis-amenager.zip](dist/permis-amenager.zip) |
+| `/controler-image-ia` | [controler-image-ia.zip](dist/controler-image-ia.zip) |
+| `/rendu-esquisse` | [rendu-esquisse.zip](dist/rendu-esquisse.zip) |
+| `/avant-apres-renovation` | [avant-apres-renovation.zip](dist/avant-apres-renovation.zip) |
+| `/insertion-paysagere-permis` | [insertion-paysagere-permis.zip](dist/insertion-paysagere-permis.zip) |
+| `/interieur-ambiance` | [interieur-ambiance.zip](dist/interieur-ambiance.zip) |
+| `/variantes-materiaux-lumiere` | [variantes-materiaux-lumiere.zip](dist/variantes-materiaux-lumiere.zip) |
+| `/plan-vers-vue-3d` | [plan-vers-vue-3d.zip](dist/plan-vers-vue-3d.zip) |
+| `/habiller-image` | [habiller-image.zip](dist/habiller-image.zip) |
+| `/planche-presentation` | [planche-presentation.zip](dist/planche-presentation.zip) |
+| `/images-reseaux-sociaux` | [images-reseaux-sociaux.zip](dist/images-reseaux-sociaux.zip) |
 
 **2. Importez la skill dans Claude.ai**
 
