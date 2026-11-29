@@ -1,0 +1,4 @@
+interface:
+  display_name: "Répondre à une demande entrante"
+  short_description: "Réponse rapide qui qualifie, sans prix prématuré, conforme CNIL"
+  default_prompt: "Utilise $repondre-demande-entrante pour rédiger la réponse à cette demande à partir des informations fournies."

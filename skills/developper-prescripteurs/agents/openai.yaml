@@ -1,0 +1,4 @@
+interface:
+  display_name: "Développer ses prescripteurs"
+  short_description: "Réseau de recommandation priorisé, sans commission"
+  default_prompt: "Utilise $developper-prescripteurs pour bâtir le réseau de prescripteurs de mon agence à partir des informations fournies."

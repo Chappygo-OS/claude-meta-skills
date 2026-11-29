@@ -1,0 +1,4 @@
+interface:
+  display_name: "Répondre à un marché public de maîtrise d'œuvre"
+  short_description: "Go/no-go, candidature, offre sur les critères et débriefing"
+  default_prompt: "Utilise $repondre-marche-public pour analyser ce DCE et préparer notre réponse."

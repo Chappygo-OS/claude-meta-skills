@@ -1,0 +1,4 @@
+interface:
+  display_name: "Traiter les objections sur les honoraires"
+  short_description: "Réponses exactes aux objections de prix, sans remise réflexe"
+  default_prompt: "Utilise $traiter-objections-honoraires pour préparer mes réponses aux objections de ce client à partir des informations fournies."
