@@ -50,6 +50,16 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/habiller-image` | `/habiller-image [image ou demande]` | Personnages, végétation locale et véhicules à la bonne échelle. |
 | `/planche-presentation` | `/planche-presentation [image ou demande]` | Planche de concours ou client, règlement vérifié. |
 | `/images-reseaux-sociaux` | `/images-reseaux-sociaux [image ou demande]` | Images pour les réseaux : formats, mention IA, statut du projet. |
+| `/repondre-demande-entrante` | `/repondre-demande-entrante [demande reçue]` | Répond vite à une demande entrante : qualification, sans prix prématuré. |
+| `/qualifier-demande-projet` | `/qualifier-demande-projet [demande, budget]` | Note une demande et décide : rendez-vous, compléments, orientation ou refus. |
+| `/preparer-premier-rendez-vous` | `/preparer-premier-rendez-vous [projet, date]` | Brief, guide de questions et note post-rendez-vous. |
+| `/presenter-proposition-honoraires` | `/presenter-proposition-honoraires [proposition, client]` | Options de mission et valeur des phases, le prix en dernier. |
+| `/traiter-objections-honoraires` | `/traiter-objections-honoraires [objection du client]` | Réponses exactes aux objections de prix, sans remise réflexe. |
+| `/relancer-devis` | `/relancer-devis [devis, date d'envoi]` | Relances utiles, règle de sortie et clôture du dossier. |
+| `/repondre-marche-public` | `/repondre-marche-public [DCE ou avis]` | Go/no-go, candidature, offre sur les critères, débriefing. |
+| `/valoriser-references` | `/valoriser-references [projet livré]` | Fiches références, études de cas, témoignages et droits d'image. |
+| `/developper-prescripteurs` | `/developper-prescripteurs [agence, territoire]` | Réseau de prescripteurs priorisé, sans commission. |
+| `/analyser-ventes-agence` | `/analyser-ventes-agence [vos données de devis]` | Entonnoir, motifs de perte et honoraires, à partir de vos données. |
 
 ---
 
@@ -107,6 +117,16 @@ Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations
 | `/habiller-image` | [habiller-image.zip](dist/habiller-image.zip) |
 | `/planche-presentation` | [planche-presentation.zip](dist/planche-presentation.zip) |
 | `/images-reseaux-sociaux` | [images-reseaux-sociaux.zip](dist/images-reseaux-sociaux.zip) |
+| `/repondre-demande-entrante` | [repondre-demande-entrante.zip](dist/repondre-demande-entrante.zip) |
+| `/qualifier-demande-projet` | [qualifier-demande-projet.zip](dist/qualifier-demande-projet.zip) |
+| `/preparer-premier-rendez-vous` | [preparer-premier-rendez-vous.zip](dist/preparer-premier-rendez-vous.zip) |
+| `/presenter-proposition-honoraires` | [presenter-proposition-honoraires.zip](dist/presenter-proposition-honoraires.zip) |
+| `/traiter-objections-honoraires` | [traiter-objections-honoraires.zip](dist/traiter-objections-honoraires.zip) |
+| `/relancer-devis` | [relancer-devis.zip](dist/relancer-devis.zip) |
+| `/repondre-marche-public` | [repondre-marche-public.zip](dist/repondre-marche-public.zip) |
+| `/valoriser-references` | [valoriser-references.zip](dist/valoriser-references.zip) |
+| `/developper-prescripteurs` | [developper-prescripteurs.zip](dist/developper-prescripteurs.zip) |
+| `/analyser-ventes-agence` | [analyser-ventes-agence.zip](dist/analyser-ventes-agence.zip) |
 
 **2. Importez la skill dans Claude.ai**
 

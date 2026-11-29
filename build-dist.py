@@ -45,6 +45,17 @@ SKILLS = [
     "habiller-image",
     "planche-presentation",
     "images-reseaux-sociaux",
+    # Sales for architects (maîtrise d'œuvre)
+    "repondre-demande-entrante",
+    "qualifier-demande-projet",
+    "preparer-premier-rendez-vous",
+    "presenter-proposition-honoraires",
+    "traiter-objections-honoraires",
+    "relancer-devis",
+    "repondre-marche-public",
+    "valoriser-references",
+    "developper-prescripteurs",
+    "analyser-ventes-agence",
     # Marketing Specialist pack (free tier only — premium skills are
     # distributed via educasium.com, not this public repo)
     "market-quick",

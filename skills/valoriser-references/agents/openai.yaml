@@ -1,0 +1,4 @@
+interface:
+  display_name: "Valoriser ses références"
+  short_description: "Fiches projet, études de cas, témoignages et droits d'image"
+  default_prompt: "Utilise $valoriser-references pour transformer nos projets livrés en références commerciales."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyser les ventes de l'agence"
+  short_description: "Entonnoir, pertes et honoraires à partir de vos données"
+  default_prompt: "Utilise $analyser-ventes-agence pour analyser les ventes de mon agence à partir des données fournies."

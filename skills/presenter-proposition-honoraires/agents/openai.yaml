@@ -1,0 +1,4 @@
+interface:
+  display_name: "Présenter une proposition d'honoraires"
+  short_description: "Options de mission, valeur des phases, prix en dernier"
+  default_prompt: "Utilise $presenter-proposition-honoraires pour préparer mon rendez-vous de présentation d'honoraires à partir des informations fournies."

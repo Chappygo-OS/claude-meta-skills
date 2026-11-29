@@ -1,0 +1,4 @@
+interface:
+  display_name: "Préparer le premier rendez-vous"
+  short_description: "Brief, guide de questions SPIN et note post-rendez-vous"
+  default_prompt: "Utilise $preparer-premier-rendez-vous pour préparer ce rendez-vous à partir des informations fournies."

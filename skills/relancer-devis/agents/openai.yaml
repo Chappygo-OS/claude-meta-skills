@@ -1,0 +1,4 @@
+interface:
+  display_name: "Relancer un devis"
+  short_description: "Relances utiles, règle de sortie et clôture du dossier"
+  default_prompt: "Utilise $relancer-devis pour préparer la relance de ce devis sans réponse à partir des informations fournies."

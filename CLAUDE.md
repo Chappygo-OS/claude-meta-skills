@@ -82,6 +82,16 @@ Reference files are named semantically (e.g. `frameworks.md`, `templates.md`, `p
 | `habiller-image` | `/habiller-image` | French architectural image skill (ChatGPT / Nano Banana): People, local vegetation and vehicles at the right scale |
 | `planche-presentation` | `/planche-presentation` | French architectural image skill (ChatGPT / Nano Banana): Competition or client board, rules checked |
 | `images-reseaux-sociaux` | `/images-reseaux-sociaux` | French architectural image skill (ChatGPT / Nano Banana): Social media images: formats, AI notice, project status |
+| `repondre-demande-entrante` | `/repondre-demande-entrante` | French sales skill for architects: Fast reply to an inbound request: qualifies, no premature price |
+| `qualifier-demande-projet` | `/qualifier-demande-projet` | French sales skill for architects: Scores a project request and decides: meeting, more info, redirect or decline |
+| `preparer-premier-rendez-vous` | `/preparer-premier-rendez-vous` | French sales skill for architects: First-meeting brief, question guide and post-meeting note |
+| `presenter-proposition-honoraires` | `/presenter-proposition-honoraires` | French sales skill for architects: Mission options and phase value, price last |
+| `traiter-objections-honoraires` | `/traiter-objections-honoraires` | French sales skill for architects: Exact answers to fee objections, no reflex discount |
+| `relancer-devis` | `/relancer-devis` | French sales skill for architects: Useful quote follow-ups, exit rule and file closing |
+| `repondre-marche-public` | `/repondre-marche-public` | French sales skill for architects: Public tender: go/no-go, application, criteria-based offer, debrief |
+| `valoriser-references` | `/valoriser-references` | French sales skill for architects: Project references, case studies, testimonials and image rights |
+| `developper-prescripteurs` | `/developper-prescripteurs` | French sales skill for architects: Prioritised referral network, no commissions |
+| `analyser-ventes-agence` | `/analyser-ventes-agence` | French sales skill for architects: Sales funnel, loss reasons and fees, from your own data |
 
 ## Skill integration chains
 

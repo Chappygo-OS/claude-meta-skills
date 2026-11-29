@@ -1,0 +1,4 @@
+interface:
+  display_name: "Qualifier une demande de projet"
+  short_description: "Noter une demande et décider : rendez-vous, compléments, orientation ou refus"
+  default_prompt: "Utilise $qualifier-demande-projet pour qualifier cette demande de projet à partir des informations fournies."
