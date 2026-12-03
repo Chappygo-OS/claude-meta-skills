@@ -1,6 +1,10 @@
 ---
 name: mcp-builder
-description: Builds a working MCP server for any software with an API — gets Claude connected to tools that don't have a native integration yet. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK). Guides the full workflow: research, implementation, testing, and evaluation.
+description: >-
+  Builds a working MCP server for any software with an API — gets Claude connected to tools that
+  don't have a native integration yet. Use when building MCP servers to integrate external APIs
+  or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK). Guides the full
+  workflow: research, implementation, testing, and evaluation.
 ---
 
 # MCP Builder

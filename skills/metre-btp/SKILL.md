@@ -4,16 +4,14 @@ description: >
   Lit des plans architecturaux (images PNG/JPG, PDF) et en extrait un métré structuré par lot et
   par local : surfaces, cloisons, doublages, portes, menuiseries, plafonds, sols, peintures,
   sanitaires, équipements. Fonctionne pour le logement, l'ERP et le tertiaire, en neuf comme en
-  réhabilitation : les paramètres propres au projet (hauteurs, finitions, convention de déduction
-  des vides, légende des plans) sont demandés à l'utilisateur ou affichés comme hypothèses à
-  confirmer, jamais fixés par défaut. Produit un fichier Excel (détail, récapitulatif, hypothèses)
-  dont le format est directement repris par le skill estimation-financiere-btp.
-  Utiliser dès que l'utilisateur mentionne : métré, relevé de plans, quantités, compter les portes,
-  relever les surfaces, lire un plan, extraire les quantités, ou fournit des images/PDF de plans à
-  analyser. Également déclencher pour : "fais le métré de ce plan", "quelles sont les surfaces",
-  "combien de portes", "relève les quantités", "prépare un tableau de métrés".
-  Toujours utiliser ce skill dès qu'un plan architectural est fourni avec une demande de chiffrage
-  ou de quantification, même si le mot "métré" n'est pas utilisé explicitement.
+  réhabilitation : les paramètres du projet (hauteurs, finitions, déduction des vides, légende
+  des plans) sont demandés ou affichés comme hypothèses à confirmer, jamais fixés par défaut.
+  Produit un fichier Excel (détail, récapitulatif, hypothèses) directement repris par le skill
+  estimation-financiere-btp. Utiliser dès que l'utilisateur mentionne : métré, relevé de plans,
+  quantités, surfaces, lire un plan, ou fournit des images/PDF de plans à analyser ("fais le
+  métré de ce plan", "combien de portes", "relève les quantités", "prépare un tableau de
+  métrés"), ou demande un chiffrage ou une quantification à partir d'un plan, même sans le mot
+  "métré".
 ---
 
 # Métré BTP — Lecture de plans et extraction des quantités

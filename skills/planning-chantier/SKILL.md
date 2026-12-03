@@ -1,6 +1,17 @@
 ---
 name: planning-chantier
-description: Generates a French construction-site execution Gantt (.xlsx) from project documents — CCTP, devis, DPGF, marchés, comptes rendus, emails, programme. Extracts the lots and sub-tasks as numbered in the marché, reconstructs the technical sequencing (new build: structure → hors d'eau → hors d'air → second œuvre → OPR/réception; renovation: diagnostics → curage/démolition → reprises → clos-couvert → second œuvre) with dependencies, dates and relative week numbers, and outputs a 3-tab .xlsx (color-coded Gantt by lot, Jalons, Notice & hypothèses). Every duration not taken from the documents is written down as a hypothesis to confirm. Works for housing, individual houses, ERP, tertiary, public or private works. Use when the user mentions planning de chantier, Gantt chantier, ordonnancement, phasage des lots, calendrier de chantier, échéancier travaux, OPC, délais d'exécution, or hands over a CCTP/devis/CR asking for a schedule. Also trigger for "planifie les travaux", "ordonne les lots", "quand intervient tel lot", and for recalibrating a schedule after a delay. Not for an architect's own mission schedule (ESQ→AOR) — that's a different document entirely.
+description: >-
+  Generates a French construction-site execution Gantt (.xlsx) from project documents (CCTP,
+  devis, DPGF, marchés, comptes rendus, emails, programme). Extracts the lots and sub-tasks as
+  numbered in the marché, reconstructs the technical sequencing for new build or renovation with
+  dependencies, dates and relative week numbers, and outputs a 3-tab .xlsx (color-coded Gantt by
+  lot, Jalons, Notice & hypothèses). Every duration not taken from the documents is written down
+  as a hypothesis to confirm. Works for housing, individual houses, ERP, tertiary, public or
+  private works. Use when the user mentions planning de chantier, Gantt chantier, ordonnancement,
+  phasage des lots, calendrier de chantier, échéancier travaux, OPC, délais d'exécution, or hands
+  over a CCTP/devis/CR asking for a schedule. Also trigger for "planifie les travaux", "ordonne
+  les lots", "quand intervient tel lot", and for recalibrating a schedule after a delay. Not for
+  an architect's own mission schedule (ESQ→AOR), which is a different document.
 ---
 
 # Planning de Chantier
