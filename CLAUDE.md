@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-A collection of 8 Claude meta-skills — reusable slash commands that install into `~/.claude/skills/` and invoke with `/skill-name`. Each skill lives in `skills/<name>/` and consists of a `SKILL.md` (the skill definition Claude reads at invocation) plus a `references/` folder (support files the skill instructions point to).
+Educasium Skills (formerly `claude-meta-skills`): the free skills published on educasium.com — reusable slash commands that install into `~/.claude/skills/` and invoke with `/skill-name`. Each skill lives in `skills/<name>/` and consists of a `SKILL.md` (the skill definition Claude reads at invocation) plus a `references/` folder (support files the skill instructions point to).
 
 ## Install
 

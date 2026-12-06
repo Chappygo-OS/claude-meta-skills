@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Install all Claude meta-skills to ~/.claude/skills/
+# Install all Educasium skills to ~/.claude/skills/
 
 set -e
 
@@ -44,7 +44,7 @@ skills=(
   "permis-amenager"
 )
 
-echo "Installing Claude meta-skills to $TARGET_DIR"
+echo "Installing Educasium skills to $TARGET_DIR"
 echo ""
 
 for skill in "${skills[@]}"; do

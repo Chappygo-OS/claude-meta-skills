@@ -1,8 +1,10 @@
-# Claude Meta-Skills
+# Educasium Skills
 
-J'ai testé 47 skills Claude. 28 ont changé ma façon de travailler.
+65 skills IA gratuites, publiées par [Educasium](https://educasium.com/ressources) (organisme de formation certifié Qualiopi) : l'administratif d'une agence d'architecture (chantier, devis et factures, contrats, urbanisme), les images d'architecture avec ChatGPT ou Nano Banana, la vente des missions, le marketing et des outils généraux pour mieux travailler avec l'IA.
 
-Ce ne sont pas des outils pour une tâche précise. Ce sont des **améliorations de la façon dont Claude pense** — chaque conversation devient plus nette, plus rapide et plus utile. À installer une fois, à utiliser partout, sur n'importe quel sujet.
+Chaque skill s'installe dans Claude (Claude.ai ou Claude Code). Une version à copier-coller existe aussi pour ChatGPT ou Gemini sur la page de chaque skill : [educasium.com/ressources](https://educasium.com/ressources).
+
+> Ce dépôt s'appelait `claude-meta-skills`. Les anciens liens redirigent ici.
 
 <!-- screenshot: Image principale — un split montrant un texte IA brut à gauche et le même texte humanisé à droite. Ou un collage de 4 outputs (une présentation, un wizard de décision, un rapport de fact-check, un prompt). Fichier suggéré : docs/images/hero.png -->
 
@@ -164,14 +166,14 @@ Pour l'application bureau Claude Code ou le terminal :
 **Toutes les skills en une commande** *(Mac/Linux)*
 
 ```bash
-curl -s https://raw.githubusercontent.com/Chappygo-OS/claude-meta-skills/main/install.sh | bash
+curl -s https://raw.githubusercontent.com/Chappygo-OS/educasium-skills/main/install.sh | bash
 ```
 
 **Une skill spécifique**
 
 ```bash
-git clone https://github.com/Chappygo-OS/claude-meta-skills.git
-cp -r claude-meta-skills/skills/humanizer ~/.claude/skills/
+git clone https://github.com/Chappygo-OS/educasium-skills.git
+cp -r educasium-skills/skills/humanizer ~/.claude/skills/
 ```
 
 > **Windows** : copiez le dossier dans `C:\Users\VotreNom\.claude\skills\`
@@ -180,7 +182,7 @@ Relancez Claude Code puis utilisez `/skill-name` dans n'importe quelle conversat
 
 ---
 
-## Les 28 skills en détail
+## Les skills en détail
 
 ### `/humanizer` — Supprime les tournures IA
 
