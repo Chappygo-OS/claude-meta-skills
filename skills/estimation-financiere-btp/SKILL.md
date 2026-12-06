@@ -3,17 +3,15 @@ name: estimation-financiere-btp
 description: >
   Génère une estimation financière indicative pour un projet de construction ou de rénovation
   (logement, ERP, tertiaire, neuf ou réhabilitation) à partir d'un métré (quantités par poste),
-  notamment celui produit par le skill metre-btp. Produit un fichier Excel avec deux onglets :
+  notamment celui produit par le skill metre-btp. Produit un fichier Excel à deux onglets :
   ESTIMATION DÉTAILLÉE (ligne par ligne, fourchette min/moy/max, origine de chaque prix) et
   SYNTHÈSE PAR LOT (totaux, pourcentages, TVA par taux). Priorité aux prix unitaires fournis par
   l'utilisateur ; à défaut, ordres de grandeur génériques datés, signalés comme non contractuels.
   Les hypothèses (localisation, coefficient régional, TVA, aléas) sont demandées ou affichées.
   Utiliser dès que l'utilisateur mentionne : estimation financière, chiffrage, budget travaux,
-  prix unitaires BTP, fourchette de coûts, enveloppe budgétaire, coût prévisionnel,
-  ou fournit un métré avec des quantités à valoriser. Également déclencher si l'utilisateur demande
-  à "valoriser un métré", "chiffrer des quantités", ou "mettre des prix sur un tableau de métrés".
-  Toujours utiliser ce skill pour tout projet BTP nécessitant une estimation financière structurée,
-  même si l'utilisateur ne mentionne pas explicitement "estimation".
+  prix unitaires BTP, fourchette de coûts, enveloppe budgétaire, coût prévisionnel, ou demande de
+  "valoriser un métré", "chiffrer des quantités", "mettre des prix sur un tableau de métrés",
+  même sans le mot "estimation".
 ---
 
 # Estimation financière BTP
